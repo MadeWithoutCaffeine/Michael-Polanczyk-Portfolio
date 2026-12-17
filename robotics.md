@@ -8,13 +8,13 @@ I am in my third year of official membership with the LEOPOLD Gear Heads, follow
 
 I’m responsible for programming and custom-part production, and I lead CAD design. I also teach teammates how to work on parts of that process.
 
-[Technical project overview](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/ftc-robotics/README.md) · [Programming reference](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/programming/ftc-programming-guides/README.md) · [Team awards](#team-awards)
+[Technical project overview](engineering/projects/ftc-robotics/README.md) · [Programming reference](engineering/projects/programming/ftc-programming-guides/README.md) · [Team awards](#team-awards)
 
 ## Responsibilities
 
 I model assemblies in Autodesk Inventor, print the parts and check how they fit on the robot. Once the mechanism is assembled, I work on the controls and help troubleshoot problems with the team.
 
-[How I use 3D printing and teach teammates](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/ftc-robotics/README.md#3d-printing-and-helping-other-students)
+[How I use 3D printing and teach teammates](engineering/projects/ftc-robotics/README.md#3d-printing-and-helping-other-students)
 
 ## Team awards
 

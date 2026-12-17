@@ -10,7 +10,7 @@ I’ve collected my certificates, medals and patches here. For team competition 
 
 | Date | Recognition | Context |
 | --- | --- | --- |
-| March 5, 2024 | Office of Naval Research Naval Science Award | Junior Division individual project, Southeast Missouri Regional Science Fair; [wing shape and lift study](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/wing-lift-study/README.md) |
+| March 5, 2024 | Office of Naval Research Naval Science Award | Junior Division individual project, Southeast Missouri Regional Science Fair; [wing shape and lift study](../engineering/projects/wing-lift-study/README.md) |
 | February 2, 2024 | Certificate of Scientific Excellence | Leopold Science Fair |
 | 2025–26 | Leopold High School Technology Award | School technology recognition |
 

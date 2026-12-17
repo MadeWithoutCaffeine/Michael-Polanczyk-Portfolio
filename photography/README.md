@@ -25,7 +25,7 @@ I use Sony E-mount lenses with the a6300.
 
 ## What I'd like to explore
 
-I’d like to try focus stacking with a [motorized macro rail](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/project-ideas/macro-rail.md). The idea is to move my camera in small steps and combine frames focused at different distances.
+I’d like to try focus stacking with a [motorized macro rail](../engineering/projects/project-ideas/macro-rail.md). The idea is to move my camera in small steps and combine frames focused at different distances.
 
 ## Photo rights
 

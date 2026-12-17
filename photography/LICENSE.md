@@ -14,4 +14,4 @@ These photographs are provided for portfolio viewing. No license is granted to c
 
 Any separately identified third-party material remains the property of its respective rights holder. This notice grants no rights in that material.
 
-The CC BY 4.0 license used by the separate Engineering---Projects repository does not apply to these photographs.
+The CC BY 4.0 license used by the [engineering folder](../engineering/LICENSE) does not apply to these photographs.

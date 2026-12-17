@@ -1,54 +1,33 @@
-# Engineering Projects
+# Engineering
 
 [Home](README.md) · [About me](about.md) · [Engineering](engineering.md) · [Robotics](robotics.md) · [Experience](experience.md) · [Awards](awards/README.md) · [Sports](sports.md) · [Goals](goals.md) · [Photography](photography/README.md)
 
-I work on mechanical design, programming and experiments through school, robotics and projects of my own. Each title opens the full project in my [engineering library](https://github.com/MadeWithoutCaffeine/Engineering---Projects).
+I work on engineering projects in class, with my robotics team and at home. I’m especially interested in how things fly, how parts fit together and what a test can tell me about a design.
 
-[Builds and experiments](#builds-and-experiments) · [Work in progress](#work-in-progress) · [Programming](#programming-projects) · [Plans](#planned-projects)
+**[Browse all engineering projects](engineering/README.md)**
 
-<a id="choose-a-project"></a>
+## Choose a project
 
-## Builds and experiments
-
-| Project | Focus | Status |
-| --- | --- | --- |
-| [MoDOT Bridge — 2026](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/modot-bridge-2026/README.md) | How two string connections affected a balsa bridge under load. | Tested · 13.2 lb at 28.65 g |
-| [FTC Robotics — Team 3665](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/ftc-robotics/README.md) | Robot controls, Inventor assemblies and custom parts for the LEOPOLD Gear Heads. | Ongoing team work |
-| [Custom PC Build](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/custom-pc/README.md) | Component selection, compact assembly and the move from an Arc A770 to an RTX 3080. | Built and in use |
-| [Airplane Wing Shape and Lift](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/wing-lift-study/README.md) | An eighth-grade investigation that earned a Naval Science Award. | Completed study |
-
-## Work in progress
-
-| Project | Focus | Status |
-| --- | --- | --- |
-| [Eclipson Vortex RC Airplane](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/rc-airplane/README.md) | Printing and assembling an Eclipson aircraft from a supplied design. | Paused · summer 2027 target |
-| [Portable Workshop Design](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/portable-workshop/README.md) | An Inventor model for a portable workspace with a separate office. | CAD in progress |
-
-## Programming projects
-
-| Project | Focus | Status |
-| --- | --- | --- |
-| [Gear Ratio and Torque Calculator](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/gear-calculator/README.md) | Explore how gear combinations affect speed, direction and torque. | Calculation checks passed |
-| [Clear — Your Everyday Space](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/clear-app/README.md) | A web workspace for notes, tasks, events and records. | In use · ongoing development |
-| [FTC Programming Guides](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/programming/ftc-programming-guides/README.md) | Twelve Java lessons, eight example OpModes and illustrated logic. | Teaching reference · robot tests pending |
-
-[Browse software and teaching resources](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/programming/README.md)
-
-## Planned projects
-
-| Project | Focus | Status |
-| --- | --- | --- |
-| [American Rocketry Challenge](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/american-rocketry-challenge/README.md) | A team design project with two classmates and our engineering instructor. | Early planning |
-| [Non-Trivial — Research Plans](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/non-trivial-research/README.md) | Possible research questions and collaboration with a friend. | Applying · topic undecided |
-| [SEMO Science Fair — Future Research](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/semo-science-fair-plans/README.md) | Possible junior- and senior-year investigations. | Considering entry |
-| [Project Ideas and Planning](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/project-ideas/README.md) | Early ideas for flight, structures, photography and the workshop. | Concepts |
+| I want to explore | Start here |
+| --- | --- |
+| How a structure performed under load | [Bridge results](engineering/projects/modot-bridge-2026/results.md) · [Test footage](engineering/projects/modot-bridge-2026/videos.md) |
+| Aircraft and experiments | [Wing study](engineering/projects/wing-lift-study/README.md) · [Vortex build](engineering/projects/rc-airplane/README.md) |
+| Computer hardware and design | [Custom PC](engineering/projects/custom-pc/README.md) · [Workshop CAD](engineering/projects/portable-workshop/README.md) |
 
 ## Robotics
 
-[My role and team awards](robotics.md) · [Programming lessons](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/programming/ftc-programming-guides/guides.md)
+I program the robot and lead CAD design on [FTC Team 3665](robotics.md). Here’s how I work on [custom parts and controls](engineering/projects/ftc-robotics/README.md).
+
+## Programming projects
+
+[Gear calculator](engineering/projects/gear-calculator/README.md) · [Clear](engineering/projects/clear-app/README.md) · [FTC lessons](engineering/projects/programming/ftc-programming-guides/README.md)
+
+## Planned projects
+
+[Team rocketry](engineering/projects/american-rocketry-challenge/README.md) · [Research interests](engineering/projects/non-trivial-research/README.md) · [Science fair](engineering/projects/semo-science-fair-plans/README.md) · [Design ideas](engineering/projects/project-ideas/README.md)
 
 ## Other technical interests
 
-I enjoy flying FPV drones, gliders and RC aircraft. I’d like to revisit my wing study with a small wind tunnel and compare designs under more consistent conditions.
+I enjoy flying FPV drones and gliders. I’d like to revisit my wing study with a small wind tunnel.
 
-[Future plans](goals.md) · [Portfolio home](README.md)
+[College and research goals](goals.md) · [Engineering license](engineering/LICENSE)

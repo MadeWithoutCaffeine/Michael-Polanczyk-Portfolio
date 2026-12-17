@@ -12,19 +12,19 @@ I’d like to join a student design team and get more experience testing aircraf
 
 ## Finish the Vortex and keep building aircraft
 
-My [Eclipson Vortex build](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/rc-airplane/README.md) is paused. My target is to finish assembly and prepare for flight by the end of summer 2027. I also want to keep designing and flying gliders, FPV drones and RC planes.
+My [Eclipson Vortex build](engineering/projects/rc-airplane/README.md) is paused. My target is to finish assembly and prepare for flight by the end of summer 2027. I also want to keep designing and flying gliders, FPV drones and RC planes.
 
 ## Get into rocketry
 
-Two classmates and I are exploring [American Rocketry Challenge ideas](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/american-rocketry-challenge/README.md) with our engineering instructor. Level 1 certification is a separate personal goal.
+Two classmates and I are exploring [American Rocketry Challenge ideas](engineering/projects/american-rocketry-challenge/README.md) with our engineering instructor. Level 1 certification is a separate personal goal.
 
 ## Apply to Non-Trivial
 
-I’m [applying to Non-Trivial](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/non-trivial-research/README.md). A friend is applying too, and we’d like to support each other’s research. I haven’t chosen a topic yet.
+In November 2026 I was working on my [Non-Trivial application](engineering/projects/non-trivial-research/README.md). I’m interested in research that connects aircraft design with practical measurements.
 
 ## Return to the SEMO science fair
 
-I’m considering [junior- and senior-year entries](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/semo-science-fair-plans/README.md). I want to choose a question I can investigate with repeatable measurements. If I build on a team project, I’ll need to check the fair’s requirements and make everyone’s contributions clear.
+I’m considering [junior- and senior-year entries](engineering/projects/semo-science-fair-plans/README.md). I want to choose a question I can investigate with repeatable measurements. If I build on a team project, I’ll need to check the fair’s requirements and make everyone’s contributions clear.
 
 ## Teach more of what I know
 
@@ -32,10 +32,10 @@ I want younger students to be able to take over a part of the robot and understa
 
 ## Design a dedicated workshop
 
-I’m modeling a [portable workshop](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/portable-workshop/README.md) with space for tools, printing and a separate office. I’d like to explore an [energy-efficient filament dryer](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/project-ideas/filament-dryer.md) for that space.
+I’m modeling a [portable workshop](engineering/projects/portable-workshop/README.md) with space for tools, printing and a separate office. I’d like to explore an [energy-efficient filament dryer](engineering/projects/project-ideas/filament-dryer.md) for that space.
 
 ## Keep developing my photography
 
 I want to keep taking [personal and client photos](photography/README.md) and try more macro work. I’m also studying Spanish independently.
 
-[More project ideas](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/project-ideas/README.md) · [Portfolio home](README.md)
+[More project ideas](engineering/projects/project-ideas/README.md) · [Portfolio home](README.md)
