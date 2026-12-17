@@ -6,11 +6,11 @@
 
 [Gallery](README.md) · [Camera gear](../README.md#equipment) · [Photo rights](../LICENSE.md)
 
-**170 photographs · One gallery**
+**170 photographs**
 
-Scroll to browse, or jump to a range: [1–30](#photos-130) · [31–60](#photos-3160) · [61–90](#photos-6190) · [91–120](#photos-91120) · [121–150](#photos-121150) · [151–170](#photos-151170)
+Jump to photos [1–30](#photos-130) · [31–60](#photos-3160) · [61–90](#photos-6190) · [91–120](#photos-91120) · [121–150](#photos-121150) · [151–170](#photos-151170)
 
-Select any photo to open the larger image.
+Select a thumbnail to open the full-size viewing copy.
 
 Some photos are from client shoots and are shared with permission. **Please do not use any photos without my prior written permission.** © Michael Polanczyk. All rights reserved. [Photo rights](../LICENSE.md).
 

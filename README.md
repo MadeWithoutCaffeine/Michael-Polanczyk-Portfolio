@@ -2,36 +2,29 @@
 
 **Engineering · Aviation · Robotics · Photography**
 
-[Home](README.md) · [About me](about.md) · [Engineering](engineering.md) · [Robotics](robotics.md) · [Experience](experience.md) · [Awards](awards/README.md) · [Sports](sports.md) · [Goals](goals.md) · [Photography](photography/README.md)
+I’m a high school junior studying pre-engineering at Cape CTC. On FTC Team 3665, I write the robot controls, lead CAD design and make custom parts. Outside robotics, I’m interested in how aircraft fly and how a design holds up when I test it.
 
-I'm a high school junior planning to attend Missouri S&T after graduation and dual major in aerospace and mechanical engineering. I like designing things, figuring out how they work, and getting them built. My projects range from RC aircraft and robot parts to a gear calculator, a custom PC, and a workshop design.
+[About me](about.md) · [All engineering projects](engineering.md) · [Experience](experience.md) · [Photo gallery](photography/gallery/README.md)
 
-I'm also considering a business minor or another minor that supports my engineering career and interest in useful research and development.
+## Selected work
 
-I take PLTW pre-engineering at Cape CTC. On FTC Team 3665, the LEOPOLD Gear Heads, I handle programming, lead CAD design, and produce custom parts. Outside engineering, I spend time on photography, National Beta Club projects, and community service.
-
-[Engineering projects](engineering.md) · [Project ideas](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/project-ideas/README.md) · [Photo gallery](photography/gallery/README.md)
-
-I'm applying to Non-Trivial, developing American Rocketry Challenge ideas with two classmates and our engineering instructor, and considering a return to the SEMO science fair during my junior and senior years. My research topic is still undecided. [More about these plans](goals.md#apply-to-non-trivial)
+| Project | What I did | Take a closer look |
+| --- | --- | --- |
+| [MoDOT bridge](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/modot-bridge-2026/README.md) | Built a 28.65 g balsa bridge that held 13.2 lb. | [Watch the load test](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/modot-bridge-2026/videos.md) |
+| [FTC Team 3665](robotics.md) | Design parts in Inventor and program the mechanisms they control. | [Explore the Java lessons](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/programming/ftc-programming-guides/guides.md) |
+| [Gear calculator](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/gear-calculator/README.md) | Wrote a browser tool to explore speed, torque and direction. | [See the test cases](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/gear-calculator/results.md) |
+| [Wing shape and lift](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/wing-lift-study/README.md) | Investigated how wing shape affects lift and earned a Naval Science Award. | [View the award record](awards/README.md#science-and-engineering) |
 
 ## Explore
 
-| Section | What you'll find |
+| Area | Where to go |
 | --- | --- |
-| [About me](about.md) | My background, education, and interests |
-| [Engineering](engineering.md) | Aircraft, robotics, structures, software, and workshop design |
-| [Robotics](robotics.md) | My role on Team 3665 and our team's awards |
-| [Experience](experience.md) | Competitions, academics, research, and service |
-| [Awards & recognition](awards/README.md) | Science fair, academic, technology, citizenship, and sports awards |
-| [Sports](sports.md) | My first baseball seasons, team championships, and what I learned |
-| [Goals](goals.md) | College plans and what I want to work on next |
-| [Photography](photography/README.md) | 170 photos, my camera gear, and photo rights |
+| Engineering | [Project directory](engineering.md) · [Programming](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/programming/README.md) · [Project ideas](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/project-ideas/README.md) |
+| Background | [About me](about.md) · [Education and skills](experience.md#education-and-technical-skills) · [College and research goals](goals.md) |
+| Team and community | [Robotics](robotics.md) · [Beta proposals](beta-projects.md) · [Service](experience.md#community-service) · [Baseball](sports.md) |
+| Recognition | [Awards and certificates](awards/README.md) · [Competition results](experience.md#national-beta-club) |
+| Photography | [My approach and equipment](photography/README.md) · [170 photographs](photography/gallery/README.md) |
 
 ## A few highlights
 
-- Straight A's and a 4.0 GPA throughout school to date.
-- Beta 3D Design: 1st in state and 8th nationally with my team.
-- Beta Robotics: 1st in state and 5th nationally with my team.
-- Project Pave the Way: 1st in districts and a top-140 national finish among around 400 teams.
-- Beta Photography: 5th in state.
-- Naval Science Award for my project on airplane-wing shape and lift.
+My Beta Robotics team placed first in state and fifth nationally. Our 3D Design team placed first in state and eighth nationally. My photography placed fifth in state. [Full results and team credit](experience.md#national-beta-club)

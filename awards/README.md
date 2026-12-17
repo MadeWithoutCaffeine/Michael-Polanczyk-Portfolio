@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [About me](../about.md) · [Engineering](../engineering.md) · [Robotics](../robotics.md) · [Experience](../experience.md) · [Awards](README.md) · [Sports](../sports.md) · [Goals](../goals.md) · [Photography](../photography/README.md)
 
-This page collects awards from science fairs, academics, technology, citizenship, and athletics. Original certificate and medal photographs are available in the gallery below.
+I’ve collected my certificates, medals and patches here. For team competition results, see [FTC seasons](../robotics.md#team-awards) and [National Beta Club](../experience.md#national-beta-club).
 
 [Science & engineering](#science-and-engineering) · [Academics](#academic-awards) · [Citizenship](#citizenship-and-leadership) · [Athletics](#athletics) · [Photos](#award-photo-gallery)
 
@@ -10,7 +10,7 @@ This page collects awards from science fairs, academics, technology, citizenship
 
 | Date | Recognition | Context |
 | --- | --- | --- |
-| March 5, 2024 | Office of Naval Research Naval Science Award | Junior Division individual project, Southeast Missouri Regional Science Fair; project on airplane wing shape and lift |
+| March 5, 2024 | Office of Naval Research Naval Science Award | Junior Division individual project, Southeast Missouri Regional Science Fair; [wing shape and lift study](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/wing-lift-study/README.md) |
 | February 2, 2024 | Certificate of Scientific Excellence | Leopold Science Fair |
 | 2025–26 | Leopold High School Technology Award | School technology recognition |
 
@@ -49,31 +49,15 @@ The photographed collection also includes an *Into the Deep* drive coach button 
 
 Certificates, medals, patches, and robotics memorabilia from my collection.
 
-![Award collection photo 2977](media/IMG_2977.jpeg)
+Select a photograph to view it at full size. [Photo index](media/README.md)
 
-![Award collection photo 2978](media/IMG_2978.jpeg)
-
-![Award collection photo 2979](media/IMG_2979.jpeg)
-
-![Award collection photo 2980](media/IMG_2980.jpeg)
-
-![Award collection photo 2981](media/IMG_2981.jpeg)
-
-![Award collection photo 2982](media/IMG_2982.jpeg)
-
-![Award collection photo 2983](media/IMG_2983.jpeg)
-
-![Award collection photo 2984](media/IMG_2984.jpeg)
-
-![Award collection photo 2985](media/IMG_2985.jpeg)
-
-![Award collection photo 2986](media/IMG_2986.jpeg)
-
-![Award collection photo 2987](media/IMG_2987.jpeg)
-
-![Award collection photo 2988](media/IMG_2988.jpeg)
-
-![Award collection photo 2989](media/IMG_2989.jpeg)
+| | | |
+| :---: | :---: | :---: |
+| [![Award collection photo 2977](media/IMG_2977.jpeg)](media/IMG_2977.jpeg) | [![Award collection photo 2978](media/IMG_2978.jpeg)](media/IMG_2978.jpeg) | [![Award collection photo 2979](media/IMG_2979.jpeg)](media/IMG_2979.jpeg) |
+| [![Award collection photo 2980](media/IMG_2980.jpeg)](media/IMG_2980.jpeg) | [![Award collection photo 2981](media/IMG_2981.jpeg)](media/IMG_2981.jpeg) | [![Award collection photo 2982](media/IMG_2982.jpeg)](media/IMG_2982.jpeg) |
+| [![Award collection photo 2983](media/IMG_2983.jpeg)](media/IMG_2983.jpeg) | [![Award collection photo 2984](media/IMG_2984.jpeg)](media/IMG_2984.jpeg) | [![Award collection photo 2985](media/IMG_2985.jpeg)](media/IMG_2985.jpeg) |
+| [![Award collection photo 2986](media/IMG_2986.jpeg)](media/IMG_2986.jpeg) | [![Award collection photo 2987](media/IMG_2987.jpeg)](media/IMG_2987.jpeg) | [![Award collection photo 2988](media/IMG_2988.jpeg)](media/IMG_2988.jpeg) |
+| [![Award collection photo 2989](media/IMG_2989.jpeg)](media/IMG_2989.jpeg) |   |   |
 
 [Back to top](#awards-and-recognition) · [Baseball story and team photos](../sports.md)
 

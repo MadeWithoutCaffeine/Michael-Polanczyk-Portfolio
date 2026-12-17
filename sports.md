@@ -6,11 +6,11 @@
 
 ## Getting the chance to play
 
-I had always wanted to be part of a sports team, but growing up in a hardworking family meant that there wasn't much time for organized sports. I finally got that opportunity during my sophomore year, when I joined the baseball team.
+I joined the Wildcats in my sophomore year. It was my first chance to play an organized team sport, and that spring we won the district championship.
 
 ## My first season
 
-I started in the fall of my sophomore year. I was completely new to playing on a team, so I spent that season learning the fundamentals, understanding the plays, and getting comfortable with the game.
+That fall I started with the fundamentals, learning the plays and getting comfortable on the field.
 
 I returned in the spring. I didn't get as much playing time as I would have liked, partly because the more experienced seniors were ahead of me. Still, being part of the team and watching how everyone worked together taught me a lot.
 
@@ -20,7 +20,7 @@ I returned in the spring. I didn't get as much playing time as I would have like
 
 ## A memorable spring
 
-That spring, our team set new school and district milestones. We won our district championship and finished first at the Oak Ridge tournament. We then advanced to the playoffs, where our season ended with a disappointing loss at home.
+Along with the district title, we finished first at the Oak Ridge tournament. We then advanced to the playoffs, where our season ended with a disappointing loss at home.
 
 ![Leopold Wildcats tournament team in dark-blue uniforms](sports/media/8FA3E5EF-8216-4661-8376-CDCC854AB9C6.png)
 
@@ -46,6 +46,6 @@ Even though the season didn't end the way we hoped, I'm glad I finally had the c
 
 *2026 Class 1 District 2 champions.*
 
-[Sports media index](sports/media/README.md)
+[Team photo index](sports/media/README.md) · [Athletic awards](awards/README.md#athletics) · [Portfolio home](README.md)
 
 *Please don't reuse my original photographs without permission.*

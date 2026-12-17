@@ -6,19 +6,15 @@
 
 I am in my third year of official membership with the LEOPOLD Gear Heads, following approximately two years of involvement before I was eligible to join.
 
-I handle the team's programming, lead CAD design in Autodesk Inventor, and take care of 3D printing and custom-part production. I also help with the robot's design, assembly, and troubleshooting.
+I’m responsible for programming and custom-part production, and I lead CAD design. I also teach teammates how to work on parts of that process.
 
-I work on both the parts and the code, then help troubleshoot them on the assembled robot. I also teach teammates parts of the process.
-
-I donated my Bambu Lab P1S to my school so other students could use it and learn to create their own parts and projects. My current home printer is a Bambu Lab P2S with an AMS 2 Pro.
+[Technical project overview](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/ftc-robotics/README.md) · [Programming reference](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/programming/ftc-programming-guides/README.md) · [Team awards](#team-awards)
 
 ## Responsibilities
 
-- Develop and maintain the robot’s control software.
-- Design custom parts and assemblies in Autodesk Inventor.
-- Manage 3D printing and production of custom parts.
-- Contribute to robot concepts, mechanism design, assembly, and troubleshooting.
-- Teach teammates programming, CAD, and manufacturing tasks.
+I model assemblies in Autodesk Inventor, print the parts and check how they fit on the robot. Once the mechanism is assembled, I work on the controls and help troubleshoot problems with the team.
+
+[How I use 3D printing and teach teammates](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/ftc-robotics/README.md#3d-printing-and-helping-other-students)
 
 ## Team awards
 
@@ -32,6 +28,4 @@ These awards belong to Team 3665 and cover the five completed seasons from 2021�
 | 2024–25 · Into the Deep | January 18, 2025 | Connect Award | [SE League Tournament](https://ftc-events.firstinspires.org/2024/USMOKSSELT/awards) |
 | 2025–26 · Decode | January 31, 2026 | Sustain Award | [SE League Tournament](https://ftc-events.firstinspires.org/2025/USMOKSSELT/awards) |
 
-[My experience and other achievements →](experience.md)
-
-[Engineering project overview](https://github.com/MadeWithoutCaffeine/Engineering---Projects/blob/main/projects/ftc-robotics/README.md) · [FTC programming guides](https://github.com/MadeWithoutCaffeine/Engineering---Projects/tree/main/projects/programming/ftc-programming-guides) · [Awards gallery](awards/README.md)
+[FTC memorabilia](awards/README.md#ftc-robotics-memorabilia) · [Other achievements](experience.md)
