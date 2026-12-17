@@ -11,35 +11,35 @@ I’ve collected my certificates, medals and patches here. For team competition 
 | Date | Recognition | Context |
 | --- | --- | --- |
 | March 5, 2024 | Office of Naval Research Naval Science Award | Junior Division individual project, Southeast Missouri Regional Science Fair; [wing shape and lift study](../engineering/projects/wing-lift-study/README.md) |
-| February 2, 2024 | Certificate of Scientific Excellence | Leopold Science Fair |
-| 2025–26 | Leopold High School Technology Award | School technology recognition |
+| February 2, 2024 | [Certificate of Scientific Excellence](media/IMG_2977.jpeg) | Leopold Science Fair |
+| 2025–26 | [Leopold High School Technology Award](media/IMG_2989.jpeg) | School technology recognition |
 
-The Naval Science Award includes a certificate, medal, and letter from the Office of Naval Research.
+My Naval Science Award includes a [certificate](media/IMG_2977.jpeg), [medal](media/IMG_2979.jpeg) and [letter from the Office of Naval Research](media/IMG_2978.jpeg).
 
 ## Academic awards
 
 | Date | Recognition | Issuer |
 | --- | --- | --- |
-| April 11, 2024 | Second place, Algebra I Team | Southeast Missouri Math Field Day at Southeast Missouri State University |
-| May 17, 2024 | Earth Science | Leopold R-III School |
-| May 19, 2023 | Math 7 | Leopold R-III School |
-| May 19, 2023 | English 7 | Leopold R-III School |
-| May 19, 2023 | Junior High Music | Leopold R-III School |
-| May 24, 2023 | Life Science | Leopold R-III School |
+| April 11, 2024 | [Second place, Algebra I Team](media/IMG_2983.jpeg) | Southeast Missouri Math Field Day at Southeast Missouri State University |
+| May 17, 2024 | [Earth Science](media/IMG_2984.jpeg) | Leopold R-III School |
+| May 19, 2023 | [Math 7](media/IMG_2985.jpeg) | Leopold R-III School |
+| May 19, 2023 | [English 7](media/IMG_2988.jpeg) | Leopold R-III School |
+| May 19, 2023 | [Junior High Music](media/IMG_2986.jpeg) | Leopold R-III School |
+| May 24, 2023 | [Life Science](media/IMG_2987.jpeg) | Leopold R-III School |
 
 ## Citizenship and leadership
 
 | Date | Recognition | Context |
 | --- | --- | --- |
-| April 14, 2026 | Outstanding Sophomore Citizen, Citizenship Honor Award | General Federation of Women's Clubs of Missouri; selected by classmates and faculty at Leopold High School |
-| 2026 | Certificate of Recognition | Missouri House of Representatives, for participation in the GFWC Sophomore Pilgrimage at the State Capitol |
+| April 14, 2026 | [Outstanding Sophomore Citizen, Citizenship Honor Award](media/IMG_2980.jpeg) | General Federation of Women's Clubs of Missouri. My classmates and faculty at Leopold High School selected me. |
+| 2026 | [Certificate of Recognition](media/IMG_2982.jpeg) | Missouri House of Representatives, for participation in the GFWC Sophomore Pilgrimage at the State Capitol |
 
 ## Athletics
 
 | Year | Recognition | Context |
 | --- | --- | --- |
-| 2026 | Class 1 District 2 Baseball Champions | Team championship patch |
-| 2026 | Academic All-State Baseball | Academic and athletic recognition patch |
+| 2026 | Class 1 District 2 Baseball Champions | [Team championship patch](media/IMG_2989.jpeg) |
+| 2026 | Academic All-State Baseball | [Academic and athletic recognition patch](media/IMG_2989.jpeg) |
 
 ## FTC robotics memorabilia
 
@@ -53,11 +53,11 @@ Select a photograph to view it at full size. [Photo index](media/README.md)
 
 | | | |
 | :---: | :---: | :---: |
-| [![Award collection photo 2977](media/IMG_2977.jpeg)](media/IMG_2977.jpeg) | [![Award collection photo 2978](media/IMG_2978.jpeg)](media/IMG_2978.jpeg) | [![Award collection photo 2979](media/IMG_2979.jpeg)](media/IMG_2979.jpeg) |
-| [![Award collection photo 2980](media/IMG_2980.jpeg)](media/IMG_2980.jpeg) | [![Award collection photo 2981](media/IMG_2981.jpeg)](media/IMG_2981.jpeg) | [![Award collection photo 2982](media/IMG_2982.jpeg)](media/IMG_2982.jpeg) |
-| [![Award collection photo 2983](media/IMG_2983.jpeg)](media/IMG_2983.jpeg) | [![Award collection photo 2984](media/IMG_2984.jpeg)](media/IMG_2984.jpeg) | [![Award collection photo 2985](media/IMG_2985.jpeg)](media/IMG_2985.jpeg) |
-| [![Award collection photo 2986](media/IMG_2986.jpeg)](media/IMG_2986.jpeg) | [![Award collection photo 2987](media/IMG_2987.jpeg)](media/IMG_2987.jpeg) | [![Award collection photo 2988](media/IMG_2988.jpeg)](media/IMG_2988.jpeg) |
-| [![Award collection photo 2989](media/IMG_2989.jpeg)](media/IMG_2989.jpeg) |   |   |
+| [![Naval Science Award and Certificate of Scientific Excellence](media/IMG_2977.jpeg)](media/IMG_2977.jpeg) | [![Office of Naval Research letter beside the science fair certificates](media/IMG_2978.jpeg)](media/IMG_2978.jpeg) | [![Naval Science Award medal on a blue ribbon](media/IMG_2979.jpeg)](media/IMG_2979.jpeg) |
+| [![Outstanding Sophomore Citizen certificate](media/IMG_2980.jpeg)](media/IMG_2980.jpeg) | [![Blue Missouri presentation folder](media/IMG_2981.jpeg)](media/IMG_2981.jpeg) | [![Missouri House of Representatives Certificate of Recognition](media/IMG_2982.jpeg)](media/IMG_2982.jpeg) |
+| [![Second-place Algebra I Team certificate](media/IMG_2983.jpeg)](media/IMG_2983.jpeg) | [![Earth Science certificate](media/IMG_2984.jpeg)](media/IMG_2984.jpeg) | [![Math 7 certificate](media/IMG_2985.jpeg)](media/IMG_2985.jpeg) |
+| [![Junior High Music certificate](media/IMG_2986.jpeg)](media/IMG_2986.jpeg) | [![Life Science certificate](media/IMG_2987.jpeg)](media/IMG_2987.jpeg) | [![English 7 certificate](media/IMG_2988.jpeg)](media/IMG_2988.jpeg) |
+| [![Baseball patches, Technology Award medal, FTC button and season pin](media/IMG_2989.jpeg)](media/IMG_2989.jpeg) |   |   |
 
 [Back to top](#awards-and-recognition) · [Baseball story and team photos](../sports.md)
 

@@ -8,7 +8,7 @@
 body { margin: 12px; background: #eeeeee; color: black; max-width: 680px; }
 h1 { font-size: 27px; margin: 22px 0 13px 5px; }
 h2 { font-size: 21px; }
-fieldset { padding: 9px; margin-bottom: 13px; }
+fieldset { min-width: 0; padding: 9px; margin-bottom: 13px; }
 fieldset:first-child { max-width: 540px; }
 fieldset:nth-child(2) { margin-left: 7px; }
 label { display: inline-block; margin: 4px 8px 9px 0; }
@@ -27,6 +27,11 @@ tr:nth-child(even) .size { margin-left: 4px; width: 69px; }
 #error { color: #a00000; }
 .scroll { overflow-x: auto; }
 .note { font-size: 13px; }
+@media (max-width: 375px) {
+  fieldset:nth-child(2) { margin-inline: 0; padding-inline: 5px; }
+  table { border-spacing: 4px 5px; }
+  td { padding-right: 2px; }
+}
 </style>
 </head>
 <body>

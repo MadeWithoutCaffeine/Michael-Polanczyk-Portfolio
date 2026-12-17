@@ -1,6 +1,6 @@
 # Programming Projects
 
-[All projects](../../README.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Tools](#tools-i-use) · [FTC lessons](#learn-ftc-programming) · [Portfolio](../../../README.md)
 
 ## Tools I use
 

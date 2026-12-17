@@ -16,7 +16,7 @@ The automated checks run the actual JavaScript extracted from the downloadable H
 | Nine equal gears | Nine 20-tooth gears, eight meshes, 1 N·m, 100 RPM | 1:1, 1 N·m, 100 RPM, same direction |
 | Zero input | 20 → 40 teeth, 0 N·m, 0 RPM | 0 N·m, 0 RPM |
 
-Run the repeatable checks with `node check.cjs` from this folder. Node is only needed for these checks, not to use the calculator.
+To repeat the checks, save the [calculator](Gear_Calculator.html) and [test script](check.cjs) in the same folder. Run `node check.cjs` there. The calculator itself runs offline in a browser.
 
 The expanded checks cover pitch-diameter inputs, same-shaft and mixed connections, zero torque/speed, every intermediate stage, input preservation, invalid data, and numerical overflow or underflow. Generated cases use a fixed seed, compare with an independent log-ratio reference, and check ideal-power conservation and direction.
 
