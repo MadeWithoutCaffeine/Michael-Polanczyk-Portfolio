@@ -1,4 +1,4 @@
-![My tools and interests around an MP glider — Inventor, Bambu Lab, Sony, TTArtisan, Rokinon, Polymaker, eSUN, REV Robotics, goBILDA, FTC, Java, HTML, CSS, JavaScript, NVIDIA, Windows and drones](assets/banner.svg)
+![Wireframe rocket surrounded by symbols for my interests in programming, robotics, photography, drones, and 3D printing](assets/banner.png)
 
 # Michael Polanczyk
 
