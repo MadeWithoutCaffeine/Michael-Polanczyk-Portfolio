@@ -12,7 +12,7 @@ I like designing a part, fitting it to a robot, and seeing how the mechanism wor
 | Section | Start here |
 | --- | --- |
 | <a id="selected-work"></a>Engineering | [Projects](engineering/README.md) |
-| Photography | [170 photographs](photography/README.md) |
+| Photography | [147 photographs](photography/README.md) |
 | <a id="a-few-highlights"></a>Experience | [Teams and community work](experience.md) |
 | Awards | [Recognition and documentation](awards/README.md) |
 | About | [My background and interests](about.md) |
