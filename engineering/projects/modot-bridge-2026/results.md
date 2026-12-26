@@ -1,6 +1,6 @@
 # MoDOT Bridge — Testing and Results
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Photos](photos.md) · [Videos](videos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Build story](build-log.md) · [Sources](sources.md)
 
 **Tested: 13.2 lb supported with a bridge mass of 28.65 g.**
 
@@ -62,5 +62,3 @@ For another build, I would:
 MoDOT announced testing for **Thursday, November 5, 2026**, at Southeast Missouri State University's Academic Hall, 900 Normal Avenue, Cape Girardeau, Missouri. Its current competition page confirms that the event took place on November 5.
 
 [MoDOT announcement](https://www.modot.org/node/96071) · [MoDOT competition recap](https://www.modot.org/bridge-competition). Checked November 14, 2026.
-
-[All projects](../../README.md) · [Project home](README.md)

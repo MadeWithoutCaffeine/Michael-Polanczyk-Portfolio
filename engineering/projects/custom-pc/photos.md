@@ -1,6 +1,6 @@
 # Custom PC Build — Photos
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Receipts](receipts.md) · [System details](verification.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md)
 
 Build photos, desk setups, and component research. Research screenshots show what I compared while planning the PC; purchase prices are listed on the [Parts and costs page](parts-and-costs.md). Select an image to open the larger view.
 

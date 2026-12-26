@@ -1,6 +1,6 @@
 # Eclipson Vortex — Parts and Costs
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Receipts](receipts.md)
 
 The component list and price breakdown. Choose Receipts for purchase screenshots.
 
@@ -40,5 +40,3 @@ The original ER6 cost $35.56 and the replacement ER8 cost $49.99. Both remain in
 The item prices come from the purchase records. The [Receipts page](receipts.md) includes viewing copies with personal details hidden.
 
 Detailed order summaries show May 11, 2026 for the initial purchases and May 26 for the ER8. Some order-list screenshots label the initial purchases May 12; the detailed summaries are used for purchase dates.
-
-[All projects](../../README.md) · [Project home](README.md)

@@ -1,10 +1,10 @@
-# Engineering Projects
+<a id="engineering-projects"></a>
 
-[Michael Polanczyk](../README.md) · [Robotics and team awards](../robotics.md) · [Photography](../photography/README.md) · [License](LICENSE)
+# Engineering
 
-I build robot parts, write software and test designs. Choose a project for the story or go straight to the photos, test results and code.
+[Portfolio](../README.md) · [Engineering overview](../engineering.md) · [License](LICENSE)
 
-[Builds and experiments](#builds-and-experiments) · [Work in progress](#work-in-progress) · [Programming](#programming-projects) · [Plans](#planned-projects)
+I build robot parts, write software and test designs. These pages show how each project started, how far I got and what I’d try next.
 
 <a id="choose-a-project"></a>
 
@@ -12,39 +12,35 @@ I build robot parts, write software and test designs. Choose a project for the s
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [MoDOT Bridge — 2026](projects/modot-bridge-2026/README.md) | [Watch the load test](projects/modot-bridge-2026/videos.md) and see [what happened to the string bracing](projects/modot-bridge-2026/results.md). | Tested · 13.2 lb at 28.65 g |
-| [FTC Robotics — Team 3665](projects/ftc-robotics/README.md) | [My work on controls and custom parts](projects/ftc-robotics/README.md#my-contribution) for the LEOPOLD Gear Heads. | Ongoing team work |
-| [Custom PC Build](projects/custom-pc/README.md) | [Assembly photos](projects/custom-pc/photos.md) and [installed hardware](projects/custom-pc/verification.md) after my switch from an Arc A770 to an RTX 3080. | Built and in use |
-| [Airplane Wing Shape and Lift](projects/wing-lift-study/README.md) | My eighth-grade science fair investigation earned a [Naval Science Award](../awards/README.md#science-and-engineering). | Completed study |
+| [MoDOT Bridge — 2026](projects/modot-bridge-2026/README.md) | A balsa bridge braced with string and put through a competition load test. | 13.2 lb supported at 28.65 g |
+| [FTC Robotics — Team 3665](projects/ftc-robotics/README.md) | Robot controls, custom parts and team coordination for the LEOPOLD Gear Heads. | Ongoing team work |
+| [Custom PC Build](projects/custom-pc/README.md) | A compact desktop that started with an Arc A770 and now runs an RTX 3080. | Built and in use |
+| [Airplane Wing Shape and Lift](projects/wing-lift-study/README.md) | My eighth-grade investigation earned a Naval Science Award. | Completed study |
 
 ## Work in progress
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Eclipson Vortex RC Airplane](projects/rc-airplane/README.md) | [Printing and assembly clips](projects/rc-airplane/videos.md) from my build of Eclipson’s design. | Paused · summer 2027 target |
-| [Portable Workshop Design](projects/portable-workshop/README.md) | My [Inventor model](projects/portable-workshop/README.md#current-cad-model) for a portable workspace with a separate office. | CAD in progress |
+| [Eclipson Vortex RC Airplane](projects/rc-airplane/README.md) | Printing, assembly and electronics for my first RC airplane, from an Eclipson design. | Paused · summer 2027 restart planned |
+| [Portable Workshop Design](projects/portable-workshop/README.md) | An Inventor model for a workshop with a separate office. | CAD in progress · proposed build |
 
 ## Programming projects
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Gear Ratio and Torque Calculator](projects/gear-calculator/README.md) | [Use the calculator](projects/gear-calculator/README.md#use-the-calculator) or [check the examples](projects/gear-calculator/results.md) for speed, direction and torque. | Calculation checks passed |
-| [Clear — Your Everyday Space](projects/clear-app/README.md) | [Desktop and mobile views](projects/clear-app/photos.md) of my web workspace for notes, tasks, events and records. | In use · ongoing development |
-| [FTC Programming Guides](projects/programming/ftc-programming-guides/README.md) | [Twelve Java lessons](projects/programming/ftc-programming-guides/guides.md), [eight examples](projects/programming/ftc-programming-guides/examples/README.md) and [illustrated logic](projects/programming/ftc-programming-guides/blocks.md). | Teaching reference · robot tests pending |
+| [Gear Ratio and Torque Calculator](projects/gear-calculator/README.md) | A browser tool for finding gear speed, direction and torque. | Calculation checks passed |
+| [Clear — Your Everyday Space](projects/clear-app/README.md) | My web workspace for notes, tasks, events and records. | Occasional use · development on hold |
+| [FTC Programming Guides](projects/programming/ftc-programming-guides/README.md) | Twelve Java lessons, eight source examples and illustrated logic. | Teaching reference · robot tests pending |
 
-[Browse software and teaching resources](projects/programming/README.md)
+[Software and teaching resources](projects/programming/README.md)
 
 ## Planned projects
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [American Rocketry Challenge](projects/american-rocketry-challenge/README.md) | A team design project with two classmates and our engineering instructor. | Design discussions · Nov 2026 |
-| [Non-Trivial — Research Plans](projects/non-trivial-research/README.md) | Research interests in flight and lightweight structures. | Application work · Nov 2026 |
-| [SEMO Science Fair — Future Research](projects/semo-science-fair-plans/README.md) | Possible junior- and senior-year investigations. | Research interest |
+| [American Rocketry Challenge](projects/american-rocketry-challenge/README.md) | My three-member team has registered and has mentor support. | Design and parts underway |
+| [Non-Trivial — Research Plans](projects/non-trivial-research/README.md) | An application to investigate flight efficiency or lightweight structures. | Top 15% · Stage 2 pending |
+| [SEMO Science Fair — Future Research](projects/semo-science-fair-plans/README.md) | A possible return to the fair with a more repeatable experiment. | Tentative · time permitting |
 | [Project Ideas and Planning](projects/project-ideas/README.md) | Early ideas for flight, structures, photography and the workshop. | Concepts |
 
-## How the projects are organized
-
-The project pages explain my role, design choices and what I could verify. For a topic overview, see [Engineering](../engineering.md). If you’re learning to program a robot, start with [setting up your first FTC program](projects/programming/ftc-programming-guides/01-setup.md).
-
-[Back to projects](#engineering-projects) · [Personal portfolio](../README.md)
+<a id="how-the-projects-are-organized"></a>

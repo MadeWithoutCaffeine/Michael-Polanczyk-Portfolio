@@ -1,6 +1,6 @@
 # Custom PC Build — Receipts
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Receipts](receipts.md) · [System details](verification.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Parts and costs](parts-and-costs.md)
 
 Purchase records for the parts listed in [Parts and actual costs](parts-and-costs.md). Personal details are hidden. Select an image to open the larger view.
 

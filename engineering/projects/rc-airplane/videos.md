@@ -1,6 +1,6 @@
 # Eclipson Vortex — Videos
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Photos](photos.md)
 
 <a id="videos"></a>
 
@@ -73,5 +73,3 @@ All 21 video files from the spring build update. Labels describe the subject sho
 All 21 clips retain their full duration. MP4 viewing copies have a maximum dimension of 480 pixels at 15 fps, with audio retained where present. The original MOV files are not included in this repository. Dates use America/Chicago time. The numbered IMG_1453 files are retained as supplied, including clips with similar or overlapping footage.
 
 </details>
-
-[All projects](../../README.md) · [Project home](README.md)

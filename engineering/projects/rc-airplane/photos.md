@@ -1,6 +1,6 @@
 # Eclipson Vortex — Photos
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Videos](videos.md)
 
 Two build photos from the April 22–May 29, 2026 update. Select a photo to open its full-size image. For recordings, choose Videos.
 
@@ -26,5 +26,3 @@ May 26, 2026 — Wing assembly with control-surface details visible.
 These JPEGs were converted from the original HEIC photos. Each associated Live Photo MOV is represented by its still image here. The original HEIC and Live Photo MOV files are not included in this repository.
 
 </details>
-
-[All projects](../../README.md) · [Project home](README.md)

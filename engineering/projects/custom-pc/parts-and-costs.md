@@ -1,6 +1,6 @@
 # Custom PC Build — Parts and Costs
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Receipts](receipts.md) · [System details](verification.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Receipts](receipts.md)
 
 All amounts are USD. Item prices below exclude order-level tax and adjustments. These are historical purchase prices, not current quotes.
 

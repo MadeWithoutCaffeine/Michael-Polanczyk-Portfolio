@@ -1,50 +1,30 @@
 # FTC Robotics — Team 3665
 
-[All projects](../../README.md) · [Project home](README.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Portfolio](../../../README.md)
 
-On the LEOPOLD Gear Heads, I work on both sides of a mechanism. I design and print the parts, write the controls and help troubleshoot the assembled robot.
+On the LEOPOLD Gear Heads, I get to work on a mechanism from the Inventor model through to the code that controls it. I coordinate FTC Team 3665 and handle all of our CAD design, 3D printing and programming. I’m also one of three teammates who assemble the robot.
 
-## At a glance
-
-| Field | Details |
-| --- | --- |
-| Status | Ongoing team work |
-| Team | LEOPOLD Gear Heads · FTC 3665 |
-| My role | Sole programmer, primary CAD designer, and person responsible for 3D printing and custom-part production |
-| Tools | Autodesk Inventor, FTC programming tools, and Bambu Lab printers |
+<a id="at-a-glance"></a>
 
 ## My contribution
 
-| Area | My work |
-| --- | --- |
-| Programming | Develop and maintain robot controls. |
-| Mechanical design | Model parts and assemblies in Autodesk Inventor and check how they fit. |
-| Manufacturing | Print custom parts, help assemble the robot and troubleshoot mechanisms with the team. |
-| Teaching | Help teammates learn the tools and take on parts of the process. |
+I model parts and assemblies in Autodesk Inventor, print them on Bambu Lab printers, and work with the other builders to check fit and troubleshoot mechanisms. I develop and maintain our controls with FTC programming tools and help teammates learn the tools so they can take on parts of the work.
 
 ## 3D printing and helping other students
 
-I donated my Bambu Lab P1S to my school so other students could use it and learn to make their own designs. At home, I now use a Bambu Lab P2S with an AMS 2 Pro. I want more students to have the tools and confidence to become creators themselves.
+I donated my Bambu Lab P1S to my school so more students could make their own designs. I use a Bambu Lab P2S with an AMS 2 Pro at home.
 
-## Project guide
-
-| Section | What you’ll find |
-| --- | --- |
-| [Programming guides](../programming/ftc-programming-guides/README.md) | Telemetry, hardware setup, controls, autonomous programming, and Pedro Pathing |
-| [My robotics experience](../../../robotics.md) | Membership history, responsibilities, and official team-award links |
-| [Awards and memorabilia](../../../awards/README.md#ftc-robotics-memorabilia) | Existing portfolio documentation and photographs |
+<a id="project-guide"></a>
 
 ## Teaching and future work
 
-I want to build on the help I already give teammates by teaching younger students introductory programming, CAD, and 3D printing. The goal is to help them take on parts of the robot and keep those skills on the team.
-
-The linked programming collection is a teaching reference. Its examples are separate from competition code. Host checks passed with test doubles. Real SDK builds and robot tests remain pending.
+I’d like to teach younger students introductory programming, CAD and 3D printing so they can contribute to the robot and pass those skills on. My [FTC Programming Guides](../programming/ftc-programming-guides/README.md) cover telemetry, hardware setup, controls, autonomous programming and Pedro Pathing. They use examples separate from our competition code. The examples passed host checks with test doubles, and still need builds with the real SDK and tests on a robot.
 
 ## Resources
 
-- [Official FIRST Tech Challenge documentation](https://ftc-docs.firstinspires.org/en/latest/)
+- [FIRST Tech Challenge documentation](https://ftc-docs.firstinspires.org/en/latest/)
 - [Official FTC programming resources](https://ftc-docs.firstinspires.org/en/latest/programming_resources/)
 
 ## Credits
 
-The robot is a team project. This page describes my responsibilities, while competition awards belong to the team. The linked programming guides are a separate teaching reference with their own setup requirements and testing limits.
+The robot and competition awards belong to the team. My [robotics page](../../../robotics.md) has our membership history and links to official results. The [awards gallery](../../../awards/README.md#ftc-robotics-memorabilia) includes team memorabilia.

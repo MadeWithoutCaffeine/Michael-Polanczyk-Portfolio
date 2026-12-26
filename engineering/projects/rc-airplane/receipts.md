@@ -1,6 +1,6 @@
 # Eclipson Vortex — Receipts
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Parts and costs](parts-and-costs.md)
 
 Purchase screenshots only. Select a receipt label below to expand its image on this page. For the itemized spending table, choose Parts & costs.
 
@@ -69,5 +69,3 @@ The ER8 receipt also includes a $19.99 phone accessory that is excluded from the
 <img src="media/receipts/IMG_2926.jpg" alt="Order list 2926" width="520">
 
 </details>
-
-[All projects](../../README.md) · [Project home](README.md)

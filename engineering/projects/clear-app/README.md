@@ -1,48 +1,19 @@
 # Clear — Your Everyday Space
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Features](features.md) · [Screenshots](photos.md) · [Desktop view](photos.md#website-version) · [Mobile view](photos.md#mobile-version) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Build story](build-log.md) · [Features](features.md) · [Screenshots](photos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
 
-I created Clear so I could check my notes, tasks and events in one place. I use the web version on my phone, and I’m working on making updates more reliable.
+I wanted to see my notes, tasks, events and other records together, so I planned Clear around what I actually needed to check and update each day. I chose what the workspace should cover and how those features should work together. I still open the web version from my phone’s home screen occasionally, and I’ve put further development on hold.
 
-## At a glance
-
-| Field | Details |
-| --- | --- |
-| Status | In use · ongoing development |
-| Goal | Make everyday information easier to organize, access, and keep up to date. |
-| My role | Purpose, feature planning, direction, and everyday use. |
-
-## Project guide
-
-| Section | What you'll find |
-| --- | --- |
-| [Story](build-log.md) | Why I created Clear and how the workspace developed |
-| [Features](features.md) | Workspace sections, connected workflows, and current limits |
-| [Screenshots](photos.md) | Desktop and mobile website views |
-| [Results](results.md) | Recorded read-only checks and their limits |
-| [Sources](sources.md) | References for future mobile development |
-
-## Background
-
-I wanted one place for notes, tasks, events, and other records. I could not find an app that brought everything together the way I wanted, so I decided to create Clear around my own needs.
-
-I currently use it as a website opened from my phone's home screen. Eventually, I would like to explore a practical iOS version with more dependable syncing.
+<a id="at-a-glance"></a>
+<a id="project-guide"></a>
+<a id="background"></a>
 
 ## Current status
 
-The web version is in use, and the connected workspace supports several types of records. Outside workflows can bring information into Clear, but direct background syncing and native iOS access are still areas for development.
+Outside workflows can bring several kinds of records into Clear. Direct background syncing and native iOS access are still areas for future development. The [results](results.md) show three read-only checks covering ledger arithmetic, workspace read consistency and health record structure.
 
-Three read-only checks are recorded in the [results page](results.md): ledger arithmetic, workspace read consistency, and health record structure.
-
-The [screenshots](photos.md) show the website on desktop and mobile. All 12 images are hosted here, with private record content blurred. I keep the live workspace and application source private.
+The gallery shows the website on [desktop](photos.md#website-version) and [mobile](photos.md#mobile-version). All 12 images are hosted here, with private content blurred. I keep the live workspace and application source private.
 
 ## Next steps
 
-- Improve update status and reliability.
-- Test repeated imports and partial updates.
-- Prepare a demonstration with fictional data.
-- Explore low-cost iOS options.
-
----
-
-[All projects](../../README.md) · [Personal portfolio](../../../README.md)
+If I resume development, I’d like to make updates easier to track and more dependable, test repeated imports and partial updates, and make a demonstration with fictional data. I’d also like to look into low-cost iOS options with more dependable syncing.

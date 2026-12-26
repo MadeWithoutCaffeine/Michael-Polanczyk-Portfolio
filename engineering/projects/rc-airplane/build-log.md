@@ -1,6 +1,6 @@
 # Eclipson Vortex — Build Story
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Photos](photos.md)
 
 The project story and dated updates. For images, choose Photos or Videos from the menu.
 
@@ -36,6 +36,4 @@ I first bought a RadioMaster ER6 six-channel receiver for $35.56, but it was too
 
 The project is paused, with the printed fuselage, wing sections, other airframe parts, reinforcement rods, and electronics packed together for a future restart. Final assembly, electronics installation, and testing are still ahead.
 
-My current goal is to finish by the end of summer 2027.
-
-[All projects](../../README.md) · [Project home](README.md)
+I plan to resume this summer and aim to finish by my senior year.

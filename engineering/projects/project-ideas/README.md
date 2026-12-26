@@ -1,14 +1,13 @@
 # Project Ideas and Planning
 
-[All projects](../../README.md) · [Project home](README.md) · [Idea index](README.md#project-guide) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Portfolio](../../../README.md)
 
-These are questions I’d like to explore as I have time and materials. Each concept links to its own notes.
+I keep these ideas when a build leaves me with a question or when I wish I had a tool I could make myself. My wing study got me thinking about a small wind tunnel. Close-up photography made me want a rail that could move the camera in small steps. I’m using these notes to work out what each idea would take before deciding which to build.
 
-## At a glance
+<a id="at-a-glance"></a>
+<a id="project-guide"></a>
 
-[Research and competitions](#research-and-competition-plans) · [Design ideas](#project-guide)
-
-## Project guide
+## Design ideas
 
 <a id="small-wind-tunnel"></a>
 
@@ -30,12 +29,8 @@ These are questions I’d like to explore as I have time and materials. Each con
 
 **[Filament dryer](filament-dryer.md)** — Design a low-energy way to store and dry filament in my [workshop](../portable-workshop/README.md).
 
-## Background
-
-Most of these ideas grew out of a project I’ve already tried or a tool I wish I had. I’m still deciding which to take further.
+<a id="background"></a>
 
 ## Research and competition plans
 
 [Non-Trivial research plans](../non-trivial-research/README.md) · [American Rocketry Challenge](../american-rocketry-challenge/README.md) · [SEMO science fair plans](../semo-science-fair-plans/README.md)
-
-[Return to engineering](../../README.md)

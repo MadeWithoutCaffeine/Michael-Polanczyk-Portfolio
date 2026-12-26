@@ -1,6 +1,6 @@
 # FTC Programming — Java Examples
 
-[All projects](../../../../README.md) · [Project home](../README.md) · [Guides](../guides.md) · [Examples](README.md) · [Blocks illustrations](../blocks.md) · [Results](../results.md) · [Sources](../sources.md) · [Portfolio](../../../../../README.md)
+[All projects](../../../../README.md) · [Project home](../README.md) · [Lessons](../guides.md) · [Blocks illustrations](../blocks.md)
 
 These are complete teaching OpModes, not a standalone robot application. Copy the selected file into `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/` in your FTC Android Studio project. Keep the package line, imports, filename, and public class name together. Deploy from Android Studio, then select the listed OpMode on the Driver Station.
 

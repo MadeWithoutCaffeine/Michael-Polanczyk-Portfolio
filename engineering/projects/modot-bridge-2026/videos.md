@@ -1,6 +1,6 @@
 # MoDOT Bridge — Competition Videos
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Photos](photos.md) · [Videos](videos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Photos](photos.md)
 
 Select a preview or the link below it to open an MP4 viewing copy.
 

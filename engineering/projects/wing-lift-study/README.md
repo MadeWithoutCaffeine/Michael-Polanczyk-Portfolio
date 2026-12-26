@@ -1,42 +1,24 @@
 # Airplane Wing Shape and Lift
 
-[All projects](../../README.md) · [Project home](README.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Portfolio](../../../README.md)
 
-How does the shape of a wing affect lift? I investigated that question in eighth grade and received a Naval Science Award at the Southeast Missouri Regional Science Fair.
+In eighth grade I wanted to find out how the shape of a wing affects lift. I investigated that question and presented the completed project at my local science fair and at the Southeast Missouri Regional Science Fair, where I received a Naval Science Award.
 
-## At a glance
-
-| Field | Details |
-| --- | --- |
-| Status | Completed science fair project |
-| Research question | How does airplane-wing shape affect lift? |
-| My role | Student researcher and presenter |
-| Recognition | Naval Science Award at the Southeast Missouri Regional Science Fair |
-
-## Background
-
-I wanted to investigate a question about flight. I presented the project at my local science fair and at the SEMO science fair.
+<a id="at-a-glance"></a>
+<a id="background"></a>
 
 ## Recognition and photos
 
-My portfolio includes the Naval Science Award certificate, medal, and letter, along with my other science fair recognition.
-
-[View the award record](../../../awards/README.md#science-and-engineering) · [Browse the award photographs](../../../awards/README.md#award-photo-gallery)
-
-This is a retrospective overview. It does not report a winning wing shape or measured lift values.
+The [award record](../../../awards/README.md#science-and-engineering) and [gallery](../../../awards/README.md#award-photo-gallery) include the certificate, medal and letter alongside my other science fair recognition. I’m sharing the record of the project and its recognition here. The original lift readings and a comparison of the wing shapes aren’t documented on this page.
 
 ## What I want to explore next
 
-I would like to revisit the question with a small wind tunnel, interchangeable wing models, and more repeatable measurements. I could use the CAD, 3D printing, and programming experience I have gained since the original project.
-
-[Small wind tunnel concept](../project-ideas/README.md#small-wind-tunnel)
-
-I'm also considering [returning to the SEMO science fair during my junior and senior years](../semo-science-fair-plans/README.md). Wing testing is one possibility, but I may choose rocketry, Non-Trivial research, another project, or a new question.
+I’d like to revisit the question using a [small wind tunnel](../project-ideas/README.md#small-wind-tunnel) and interchangeable wing models. I could use what I’ve learned about CAD, 3D printing and programming to make measurements easier to repeat. If I [return to the SEMO science fair](../semo-science-fair-plans/README.md) in my junior or senior year, I might choose wing testing, rocketry, a Non-Trivial research question or something new.
 
 ## Further reading
 
-These are background resources for readers, not a reconstructed bibliography of the original project.
+These NASA resources explain the concepts behind the question.
 
-- [NASA: Factors that affect lift](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/factors-that-affect-lift/)
-- [NASA: Wing geometry](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wing-geometry/)
-- [NASA: Beginner’s Guide to Aeronautics](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/)
+- [Factors that affect lift](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/factors-that-affect-lift/)
+- [Wing geometry](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wing-geometry/)
+- [Beginner’s Guide to Aeronautics](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/)

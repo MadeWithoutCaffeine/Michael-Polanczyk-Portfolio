@@ -1,6 +1,6 @@
 # FTC Programming — Results and Limits
 
-[All projects](../../../README.md) · [Project home](README.md) · [Guides](guides.md) · [Examples](examples/README.md) · [Blocks illustrations](blocks.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../../README.md)
+[All projects](../../../README.md) · [Project home](README.md) · [Java examples](examples/README.md) · [Sources](sources.md)
 
 ## Review scope
 

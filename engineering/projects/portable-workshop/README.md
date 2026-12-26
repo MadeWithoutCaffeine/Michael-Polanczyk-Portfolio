@@ -1,32 +1,15 @@
 # Portable Workshop Design
 
-[All projects](../../README.md) · [Project home](README.md) · [Design log](design-log.md) · [Current CAD](#current-cad-model) · [Printing setup](#printing-and-computer-setup) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Design log](design-log.md) · [CAD model](#current-cad-model) · [Portfolio](../../../README.md)
 
-I’m using Autodesk Inventor to plan a portable workshop. I want space to leave a project set up between sessions and a sliding door that lets me close off the office. The design is still in CAD.
+I wanted a place where I could leave a project set up between work sessions, so I started designing a portable workshop in Autodesk Inventor. I’m working out the dimensions, frame and roof, and planning an open workspace with a sliding door to close off the office. The workshop is a future proposal and is still at the CAD stage.
 
-## At a glance
-
-| Field | Details |
-| --- | --- |
-| Status | Design in progress · not built |
-| Design update | November 12, 2026 |
-| Goal | A separate space for my tools, 3D printing, CAD, programming, and projects |
-| My role | Dimensions, layout, frame design, roof geometry, portability planning, and CAD modeling |
-| Tools | Autodesk Inventor, sketches, and independent research |
-
-## Project guide
-
-| Section | What you'll find |
-| --- | --- |
-| [Design log](design-log.md) | How I've rethought the design and what still needs work |
-| [Current CAD model](#current-cad-model) | A photo of the unfinished framing model |
-| [Printing and computer setup](#printing-and-computer-setup) | Equipment I use now and what I want to move into the workshop |
+<a id="at-a-glance"></a>
+<a id="project-guide"></a>
 
 ## Why I want the workshop
 
-I currently share an office at home with three other family members. Between everyone's belongings and equipment, it gets difficult to find enough room for my own work and projects. I want a separate space that I can organize around the things I do, with somewhere to keep my tools, printers, and projects between work sessions.
-
-The main workspace will stay open so I can use the floor space efficiently and arrange the work surfaces around my needs. A sliding door will let me close off the office when I want a separate place to work, or leave it open to the rest of the workshop.
+I share an office at home with three other family members, so it’s hard to find room for my tools and projects. With an open floor, I could arrange my work surfaces around the job at hand. When I need a separate place for CAD, programming or other desk work, I could close the sliding door.
 
 ## Current CAD model
 
@@ -34,23 +17,12 @@ The main workspace will stay open so I can use the floor space efficiently and a
 
 *Current design shared November 12, 2026. The roof assembly is shown above the walls so the framing is easier to see. This revision is unfinished and still needs adjustments.*
 
-I've rethought the geometry and framing many times while researching how the pieces should fit together. I'm also working through heating systems, insulation, doors, and windows as part of the overall design. The dimensions, frame design, and approach to portability are my own.
-
-CAD gives me a way to check the vision before committing money to materials. It also makes it easier to spot conflicts and change the design while it is still a model. The framing, connections, and other construction details still need work before I can build it.
+The layout, dimensions, framing, roof geometry and approach to portability are my design. I’ve reworked them using sketches, research and Inventor. Working in CAD lets me check clearances and see how parts fit before I spend money on materials.
 
 ## Printing and computer setup
 
-I donated my Bambu Lab P1S to my school so other students could use it, learn to make things, and become creators themselves. At home, I now use a **Bambu Lab P2S with an AMS 2 Pro**.
-
-I want to move my 3D-printing equipment into the workshop and build a filament dryer for long-term use. Keeping electricity use low is one of the main goals for that dryer. Its design and actual power use still need to be worked out.
-
-For the office, I'm considering either moving my current desktop setup or building another computer for CAD, programming, and project work. I haven't decided which option makes more sense yet.
+I use a **Bambu Lab P2S with an AMS 2 Pro** at home. I donated my P1S to my school so other students could learn to make their own designs. I’d like to move my printing equipment into the workshop and build a [filament dryer](../project-ideas/filament-dryer.md) for long-term use. I want to keep its electricity use low and would need to measure it once I have a design to test. I’m also deciding whether to move my desktop setup or build another computer for this space.
 
 ## Next steps
 
-- Refine the framing and roof geometry in Inventor.
-- Check the overall dimensions, door and window openings, and sliding-door office layout.
-- Work through heating, cooling, insulation, and weather sealing.
-- Refine the base, connections, and plan for moving the finished workshop.
-- Plan the printing area and filament dryer.
-- Develop a materials list and cost estimate before buying supplies.
+I still need to refine the frame, roof and base, check the windows and doors, and work through heating, cooling, insulation and weather sealing. I’ll also need to plan how to move the finished workshop, finish the printing area and estimate the material costs before buying supplies.

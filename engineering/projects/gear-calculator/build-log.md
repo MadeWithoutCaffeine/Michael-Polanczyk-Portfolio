@@ -1,6 +1,6 @@
 # Gear Calculator — Build Story
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Code illustrations](photos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Code illustrations](photos.md) · [Results](results.md)
 
 In late September 2026, my Principles of Engineering class at CTC got me interested in gear ratios and how they affect torque and speed. I wanted to understand what happens when you change gear sizes or connect several gears together, so I thought a simple calculator would be a fun project.
 

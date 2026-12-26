@@ -1,8 +1,8 @@
 # Awards and Recognition
 
-[Home](../README.md) · [About me](../about.md) · [Engineering](../engineering.md) · [Robotics](../robotics.md) · [Experience](../experience.md) · [Awards](README.md) · [Sports](../sports.md) · [Goals](../goals.md) · [Photography](../photography/README.md)
+[Home](../README.md) · [Experience and Beta results](../experience.md#national-beta-club) · [FTC team results](../robotics.md#team-awards)
 
-I’ve collected my certificates, medals and patches here. For team competition results, see [FTC seasons](../robotics.md#team-awards) and [National Beta Club](../experience.md#national-beta-club).
+This page keeps my individual recognition and award documentation together. Team results are identified as team results; see [FTC seasons](../robotics.md#team-awards) and [National Beta Club](../experience.md#national-beta-club).
 
 [Science & engineering](#science-and-engineering) · [Academics](#academic-awards) · [Citizenship](#citizenship-and-leadership) · [Athletics](#athletics) · [Photos](#award-photo-gallery)
 

@@ -1,6 +1,6 @@
 # MoDOT Bridge — Photos
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Photos](photos.md) · [Videos](videos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Videos](videos.md)
 
 Construction photos in approximate sequence, followed by two views of the bridge after testing. Select a photo to open the larger image.
 
@@ -95,5 +95,3 @@ The following photos show the bridge after it was returned from competition test
 [Watch the competition videos](videos.md) · [Read the results](results.md)
 
 [Back to project home](README.md)
-
-[All projects](../../README.md) · [Project home](README.md)

@@ -1,6 +1,6 @@
 # Custom PC Build — System Details
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Receipts](receipts.md) · [System details](verification.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Parts and costs](parts-and-costs.md)
 
 ## Current system
 

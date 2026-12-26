@@ -1,6 +1,6 @@
 # 08 · Autonomous and State Machines
 
-[All projects](../../../README.md) · [Project home](README.md) · [Guides](guides.md) · [Examples](examples/README.md) · [Blocks illustrations](blocks.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../../README.md)
+[All projects](../../../README.md) · [Project home](README.md) · [Lessons](guides.md) · [Java examples](examples/README.md)
 
 **Question:** How do I run a sequence without freezing the loop?
 

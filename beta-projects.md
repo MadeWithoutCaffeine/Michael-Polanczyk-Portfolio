@@ -1,19 +1,19 @@
 # Beta Club — Project Proposals
 
-[Home](README.md) · [About me](about.md) · [Engineering](engineering.md) · [Robotics](robotics.md) · [Experience](experience.md) · [Awards](awards/README.md) · [Sports](sports.md) · [Goals](goals.md) · [Photography](photography/README.md)
+[Home](README.md) · [Experience and results](experience.md#national-beta-club)
 
-My National Beta Club teams developed budgets and presented plans for two community projects. Both entries were proposals.
+My National Beta Club teams developed budgets and presented plans for two community projects. Both entries were proposals; neither page describes a project as implemented.
 
 ## Project Pave the Way
 
 **2025 · First in districts · Top 140 nationally**
 
-We proposed paving the school parking lot and adding an accessible sidewalk to the gym. [Read the access proposal and competition result](beta/project-pave-the-way.md).
+Our team proposed paving the school parking lot and adding an accessible sidewalk to the gym. We placed first at districts, qualified directly for nationals, and finished in the top 140 among approximately 400 national teams. [Read the proposal and result](beta/project-pave-the-way.md).
 
 ## Beta Buddies
 
-**2026 · Third honorable mention**
+**2026 · Third honorable mention · Did not advance**
 
-We proposed small weekend outings to give people with disabilities more opportunities to socialize after graduation. [Read the program proposal](beta/beta-buddies.md).
+Our team proposed weekend outings to give people with disabilities more opportunities to socialize after graduation. The proposal received third honorable mention and did not advance. [Read the program proposal](beta/beta-buddies.md).
 
-[All Beta results](experience.md#national-beta-club) · [Community service](experience.md#community-service)
+[Community service](experience.md#community-service) · [All experience](experience.md)

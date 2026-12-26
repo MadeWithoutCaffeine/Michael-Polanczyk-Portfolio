@@ -1,6 +1,6 @@
 # Gear Calculator — Results and Limits
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Code illustrations](photos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Build story](build-log.md) · [Sources](sources.md)
 
 The automated checks run the actual JavaScript extracted from the downloadable HTML file.
 

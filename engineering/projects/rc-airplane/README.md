@@ -1,52 +1,25 @@
 # Eclipson Vortex RC Airplane
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Parts & costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Build story](build-log.md) · [Parts and costs](parts-and-costs.md) · [Photos](photos.md) · [Videos](videos.md) · [Receipts](receipts.md) · [Portfolio](../../../README.md)
 
-I’m printing and assembling an Eclipson Vortex from Eclipson’s design. I’ve printed wing and airframe sections and bought the main electronics. The build is paused before final assembly and flight testing.
+I looked into designing my first RC airplane from scratch, then chose the Eclipson Vortex so I could go into the build with a clearer idea of the costs. Eclipson designed the aircraft. I’m choosing the components, printing and assembling the airframe, and working out how the electronics fit. I’ve printed wing and airframe sections and bought the main electronics and control hardware. I plan to resume in summer 2027 and aim to finish by my senior year.
 
-## At a glance
-
-| Field | Details |
-| --- | --- |
-| Status | Paused · target: end of summer 2027 |
-| Goal | Finish the build, complete ground checks, and prepare for flight testing. |
-| My role | Component research, printing, assembly, and integration; aircraft design by Eclipson. |
-
-## Project guide
-
-| Section | What you'll find |
-| --- | --- |
-| [Story](build-log.md) | Aircraft selection, printing, assembly, and build setbacks |
-| [Parts & costs](parts-and-costs.md) | Airframe materials, electronics, purchases, and cost limits |
-| [Photos](photos.md) | Printing and assembly, with capture dates where known |
-| [Videos](videos.md) | Printing and assembly clips with click-to-open links |
-| [Receipts](receipts.md) | Redacted purchase records |
+<a id="at-a-glance"></a>
+<a id="project-guide"></a>
+<a id="background"></a>
 
 [<img src="media/photos/IMG_1442.jpg" alt="Open Photos: Vortex wing assembly" width="600">](photos.md)
 
 *Wing assembly, May 26, 2026. Select the image to open Photos.*
 
-## Background
-
-I chose the Eclipson Vortex as my first airplane build after researching the cost and practical limits of designing one from scratch. The project lets me work on printing, assembly, and electronics before taking on a full aircraft design.
-
 ## Current status
 
-I have printed airframe and wing sections and purchased the main electronics and control hardware. The April 22–May 29 progress update is documented by photos and videos captured on May 22, 26, and 27.
-
-A stolen carbon-fiber shipment and the change from an ER6 to an ER8 receiver added delays and cost. Final assembly, electronics installation, ground checks, and flight testing are still ahead.
+My April 22–May 29 build update includes [photos](photos.md) and [videos](videos.md) from May 22, 26 and 27. A stolen carbon-fiber shipment and a switch from an ER6 to an ER8 receiver added delays and cost.
 
 ## Next steps
 
-- Inventory stored parts and replace any missing reinforcement.
-- Complete airframe assembly and electronics installation.
-- Configure controls and complete balance, range, and ground checks.
-- Carry out the first flight and record the results.
+I want to inventory the stored parts and replace any missing reinforcement, finish the airframe and install the electronics. After setting up the controls, I’ll need to check balance and range and finish the ground checks before I try a first flight and record the results.
 
 ## Credits
 
-The aircraft design and supplied CAD/printing files are by [Eclipson](https://www.eclipson-airplanes.com/). My work is researching, printing, selecting and integrating components, assembling, and documenting this build.
-
----
-
-[All projects](../../README.md) · [Personal portfolio](../../../README.md)
+[Eclipson](https://www.eclipson-airplanes.com/) supplied the design and CAD and printing files. The [build story](build-log.md) records my research, printing, part selection, assembly and integration work.

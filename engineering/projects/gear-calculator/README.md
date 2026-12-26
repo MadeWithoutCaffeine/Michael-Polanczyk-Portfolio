@@ -1,45 +1,23 @@
 # Gear Ratio and Torque Calculator
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Code illustrations](photos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Build story](build-log.md) · [Code illustrations](photos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
 
-What happens to torque and speed when I change a gear? I wrote a browser calculator to try different combinations from my Principles of Engineering class.
+In late September 2026, we worked on gear ratios in my Principles of Engineering class at CTC. I wanted to see what happened when I changed the gear sizes or how they connected, so I wrote a calculator in HTML, CSS and JavaScript. I used Google and Reddit when I needed help with the code or the math.
 
 ## Use the calculator
 
-Download [Gear_Calculator.html](Gear_Calculator.html) with GitHub’s **Download raw file** button. Open the saved file in a browser. The page works offline and contains all the HTML, CSS and JavaScript.
+Open [Gear_Calculator.html](Gear_Calculator.html) on GitHub and select **Download raw file**. Open the saved file in a browser. The file contains everything it needs to work offline.
 
-For example, try a 20-tooth gear driving a 40-tooth gear at 100 RPM. With an external mesh, the second gear turns at 50 RPM in the opposite direction. [See the calculation checks](results.md).
+Try a 20-tooth gear driving a 40-tooth gear at 100 RPM. With an external mesh, the second gear turns at 50 RPM in the opposite direction.
 
-## At a glance
-
-| Field | Details |
-| --- | --- |
-| Status | Working · calculation checks passed |
-| Goal | Explore the gear ratios covered in Principles of Engineering at CTC. |
-| My role | HTML, CSS, JavaScript, and calculations; Google and Reddit for coding and math help. |
-
-## Project guide
-
-| Section | What you'll find |
-| --- | --- |
-| [Story](build-log.md) | Why I built the calculator and what I learned |
-| [Code illustrations](photos.md) | Code excerpts rendered from the October 31 version |
-| [Results](results.md) | Calculation checks, assumptions, and physical testing still to do |
-| [Sources](sources.md) | Equation references and coding resources |
-
-## Background
-
-In late September 2026, my Principles of Engineering class at CTC got me interested in how gear sizes affect torque and speed. I wanted a small project where I could enter different combinations and check the results.
+<a id="at-a-glance"></a>
+<a id="project-guide"></a>
+<a id="background"></a>
 
 ## Current status
 
-The calculator handles two to nine gears using tooth counts or pitch diameters. Connections can be external meshes, shared shafts, or uncrossed chains. Results assume no friction losses.
+The calculator handles two to nine gears using tooth counts or pitch diameters. You can join them with external meshes, shared shafts or uncrossed chains. The output for speed, direction and torque assumes no friction losses. The [calculation checks](results.md) passed. The [code illustrations](photos.md) show excerpts from the October 31 version.
 
 ## Next steps
 
-- Compare the predictions with a physical gear setup.
-- Add actual measurements and photos from that test.
-
----
-
-[All projects](../../README.md) · [Personal portfolio](../../../README.md)
+I’d like to compare the predictions with a physical gear setup and record measurements and photos from that test.

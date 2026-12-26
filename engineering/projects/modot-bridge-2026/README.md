@@ -1,51 +1,23 @@
 # MoDOT Bridge — 2026
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Photos](photos.md) · [Videos](videos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Build story](build-log.md) · [Photos](photos.md) · [Videos](videos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
 
-My balsa bridge weighed **28.65 g** and supported **13.2 lb**. When I got it back, the frame was still standing. Two loose strings showed me where to focus my next round of testing.
+I drew and built a balsa bridge for the MoDOT competition and used string to brace the wooden frame. It weighed **28.65 g** and supported **13.2 lb**. When I got it back, the frame was still standing and two strings hung loose. I want to test how I anchor and tension those strings before building another bridge.
 
-## At a glance
-
-| Field | Details |
-| --- | --- |
-| Status | Competition tested · results and post-test inspection documented |
-| Goal | Build a lightweight bridge within the competition's material and design constraints. |
-| My role | Final design, drawings, construction, string tensioning, and research. |
-| Bridge mass | 28.65 g |
-| Supported load | 13.2 lb, approximately 5.99 kg |
-| Calculated load-to-mass ratio | Approximately 209:1; calculated from the reported measurements, not an official score. |
-| Main lesson | Check string tension and anchoring as carefully as the wooden frame. |
-
-## Project guide
-
-| Section | What you'll find |
-| --- | --- |
-| [Story](build-log.md) | Design choices, construction, the test, and my reflection |
-| [Photos](photos.md) | 19 construction photos and two post-test views |
-| [Videos](videos.md) | Load-test footage, a results clip, and a wide view |
-| [Results](results.md) | Measured load, the string failure sequence, and lessons for next year |
-| [Sources](sources.md) | Competition references, media notes, and design credits |
+<a id="at-a-glance"></a>
+<a id="project-guide"></a>
+<a id="background"></a>
 
 [<img src="media/photos/post-test-side-view.jpeg" alt="Bridge after competition testing, with the wooden frame standing and loose strings visible" width="900">](photos.md#post-test-photos)
 
 *After the test. The frame was still standing when I received it back; the loose strings were the main visible change.*
 
-## Background
-
-I wanted to take part in the MoDOT bridge competition and apply what I was learning about design and structures. I explored several layouts before drawing my final design on paper. With limited time and no extra supplied material for experiments, I chose a simpler design and emphasized a strong base. Construction took roughly four to four and a half days.
+I researched several layouts before drawing the final design on paper. With limited time and only the supplied materials, I settled on a simpler design with a strong base. I built and tensioned the bridge over roughly four to four and a half days. The [photo gallery](photos.md) has 19 construction photos and two post-test views.
 
 ## What happened during testing
 
-The bridge weighed **28.65 grams** and supported **13.2 pounds**. I traced the early end of the test to two strings I had tensioned slightly too tightly. One loosened and another slipped, which disrupted the bracing and ended the test.
+The load of 13.2 lb is about 5.99 kg. Dividing it by the bridge mass gives a calculated ratio of about 209:1. That ratio is separate from the official competition score. Two strings I had tensioned slightly too tightly lost their hold. One loosened and another slipped, disrupting the bracing and ending the test. I had expected around 90% efficiency before testing. The condition of the returned frame alone leaves its remaining capacity unknown.
 
-When I received the bridge back, it was still intact and appeared nearly unchanged apart from the two loose strings. That was useful to see, but it does not tell me how much more load it could have supported. My earlier estimate of around 90% efficiency was a personal expectation, not a verified result.
+[Testing details](results.md) · [Competition recordings](videos.md)
 
-[Read the full testing account](results.md) · [Watch the videos](videos.md)
-
-## Next steps
-
-- For a future build, test string anchors and tension before the competition.
-
----
-
-[All projects](../../README.md) · [Personal portfolio](../../../README.md)
+<a id="next-steps"></a>

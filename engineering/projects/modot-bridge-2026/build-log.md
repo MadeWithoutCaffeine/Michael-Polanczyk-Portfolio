@@ -1,6 +1,6 @@
 # MoDOT Bridge — Build Story
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Photos](photos.md) · [Videos](videos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Photos](photos.md) · [Results](results.md)
 
 ## 1. How I learned about the competition
 
@@ -69,5 +69,3 @@ Next year, I want to start earlier and be better prepared. I hope to get extra t
 I am also interested in scholarship opportunities connected to the competition because I am working toward attending Missouri S&T. MoDOT's current recap says Missouri S&T and SEMO awarded scholarships to top winners this year, but that does not establish my eligibility or the terms for next year. I still value the experience, effort, and learning that this project represents.
 
 [See all construction photos](photos.md) · [Read testing results](results.md)
-
-[All projects](../../README.md) · [Project home](README.md)

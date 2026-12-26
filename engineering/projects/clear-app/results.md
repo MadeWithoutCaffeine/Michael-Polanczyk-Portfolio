@@ -1,6 +1,6 @@
 # Clear — Results and Limits
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Features](features.md) · [Screenshots](photos.md) · [Desktop view](photos.md#website-version) · [Mobile view](photos.md#mobile-version) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md) · [Build story](build-log.md) · [Sources](sources.md)
 
 ## What I have working
 

@@ -1,6 +1,6 @@
 # Gear Calculator — Code Illustrations
 
-[All projects](../../README.md) · [Project home](README.md) · [Story](build-log.md) · [Code illustrations](photos.md) · [Results](results.md) · [Sources](sources.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Project home](README.md)
 
 These code excerpts were rendered from the October 31, 2026 version. The calculator received validation updates on November 12; these illustrations show the earlier calculation and example-loading code. They are not browser screenshots.
 

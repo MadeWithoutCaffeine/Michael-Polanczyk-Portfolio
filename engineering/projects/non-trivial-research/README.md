@@ -1,15 +1,13 @@
 # Non-Trivial — Research Plans
 
-[All projects](../../README.md) · [Project home](README.md) · [Portfolio](../../../README.md)
+[All projects](../../README.md) · [Portfolio](../../../README.md)
 
-I’m interested in Non-Trivial as a way to take on an independent research question. I want to start with a problem I can investigate with evidence and learn how to explain the limits of my results.
+I applied to Non-Trivial to investigate an independent research question. My [earlier wing study](../wing-lift-study/README.md) made me think about how I could get more repeatable measurements in aircraft testing. I’m interested in flight efficiency and how to make structures light and strong. I want a question I can test and results whose limits I can explain.
 
-## Possible directions
-
-My interests include flight efficiency, aircraft testing and lightweight structures. My [earlier wing study](../wing-lift-study/README.md) is one reason I’d like to work with more repeatable measurements.
+<a id="possible-directions"></a>
 
 ## Current status
 
-This is a research goal. In November 2026, I was working on an application.
+I advanced to Stage 2 of the Non-Trivial application, placing in the top 15%. Stage 2 is still pending.
 
-[Non-Trivial](https://www.non-trivial.org/) · [Other research interests](../semo-science-fair-plans/README.md)
+[Non-Trivial](https://www.non-trivial.org/) · [Science fair plans](../semo-science-fair-plans/README.md)
