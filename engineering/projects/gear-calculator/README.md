@@ -6,7 +6,7 @@ In late September 2026, we worked on gear ratios in my Principles of Engineering
 
 ## Use the calculator
 
-Open [Gear_Calculator.html](Gear_Calculator.html) on GitHub and select **Download raw file**. Open the saved file in a browser. The file contains everything it needs to work offline.
+Open [Gear_Calculator.html](Gear_Calculator.html) on GitHub and select **Download raw file** to save a copy that works offline. Open the saved file in a browser, or **[use the live calculator](https://mp-engineering-portfolio.web.app/engineering/projects/gear-calculator/Gear_Calculator)**.
 
 Try a 20-tooth gear driving a 40-tooth gear at 100 RPM. With an external mesh, the second gear turns at 50 RPM in the opposite direction.
 

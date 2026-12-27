@@ -11,8 +11,8 @@ I like designing a part, fitting it to a robot, and seeing how the mechanism wor
 
 | Section | Start here |
 | --- | --- |
-| <a id="selected-work"></a>[**Engineering**](engineering/README.md) | Builds, research, and code. |
-| [**Photography**](photography/README.md) | 143 photographs. |
-| <a id="a-few-highlights"></a>[**Experience**](experience.md) | Teams and community work. |
-| [**Awards**](awards/README.md) | Recognition and records. |
-| [**About**](about.md) | My background and interests. |
+| <a id="selected-work"></a>[**Engineering**](engineering/README.md) | Robot builds, wing lift experiments, and software tools. |
+| [**Photography**](photography/README.md) | 143 photographs of nature, animals, and everyday details. |
+| <a id="a-few-highlights"></a>[**Experience**](experience.md) | My roles in FTC robotics, Beta Club, and community service. |
+| [**Awards**](awards/README.md) | Science fair, academic, citizenship, and athletics recognition. |
+| [**About**](about.md) | My pre-engineering studies, interest in flight, and college plans. |
