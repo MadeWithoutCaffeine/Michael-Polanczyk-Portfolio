@@ -1,4 +1,4 @@
-![Wireframe rocket surrounded by symbols for programming, robotics, photography, drones, and 3D printing](assets/banner.png)
+![An ivory and red model sailplane banking in front of the setting sun above blue-green ridges and a winding lake](assets/banner.svg)
 
 # Michael Polanczyk
 

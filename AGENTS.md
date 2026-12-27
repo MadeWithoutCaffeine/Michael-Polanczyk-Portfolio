@@ -15,7 +15,7 @@ Edit these Markdown sources in this repository. Keep links relative.
 | [engineering/projects](engineering/README.md) | Build, research and programming projects; each project has its own folder |
 | [photography](photography/README.md) | Photo gallery and licenses |
 | [awards](awards/README.md) | Recognition and supporting documentation |
-| [assets](assets/banner.png) | Portfolio artwork |
+| [assets](assets/banner.svg) | Portfolio artwork |
 
 Keep team credit, rights, redactions, technical limits and measured values accurate. Only publish verified, approved facts. Run `git diff --check` and, for calculator changes, `node engineering/projects/gear-calculator/check.cjs` from this repository. When the paired local maintenance tools are available, also run the public portfolio checker, preview builder and preview checker documented in the maintenance workspace.
 
