@@ -6,9 +6,9 @@ I photograph nature, animals, and everyday details, along with small client shoo
 
 ## Photo gallery
 
-[![View all 147 photos](view-photos.svg)](gallery/README.md)
+[![View all 143 photos](view-photos.svg)](gallery/README.md)
 
-Browse all [147 photographs](gallery/README.md) in one scrolling gallery. Jump links make the set easier to navigate, and the numbered sequence can grow as I add selected work.
+Browse all [143 photographs](gallery/README.md) in one scrolling gallery. Jump links make the set easier to navigate, and the numbered sequence can grow as I add selected work.
 
 Some photos are from client shoots and are shared with permission. **Please do not use any photos without my prior written permission.** [Photo rights](LICENSE.md).
 

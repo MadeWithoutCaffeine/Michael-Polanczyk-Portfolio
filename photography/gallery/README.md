@@ -6,7 +6,7 @@
 
 [Gallery](README.md) · [Camera gear](../README.md#equipment) · [Photo rights](../LICENSE.md)
 
-**147 photographs**
+**143 photographs**
 
 Jump to photos [1–30](#photos-130) · [31–60](#photos-3160) · [61–90](#photos-6190) · [91–120](#photos-91120) · [121–150](#photos-121150) · [151–170](#photos-151170)
 
@@ -49,12 +49,12 @@ Some photos are from client shoots and are shared with permission. **Please do n
 | | | |
 | :---: | :---: | :---: |
 | [![Photo 67 — Smiling pair framed by dark sunflower leaves](../previews/DSC03454.jpg)](../images/DSC03454.jpg) | [![Photo 68 — Long dress flowing in a field at dusk](../previews/DSC03462.jpg)](../images/DSC03462.jpg) | [![Photo 71 — Black-and-white portrait in a flowing dress](../previews/DSC03533.jpg)](../images/DSC03533.jpg) |
-| [![Photo 73 — Cat on a brick path beside white flowers](../previews/DSC03628.jpg)](../images/DSC03628.jpg) | [![Photo 74 — Fluffy cat standing on sunlit paving stones](../previews/DSC03634.jpg)](../images/DSC03634.jpg) | [![Photo 75 — Rows of American flags across a road](../previews/DSC03671.jpg)](../images/DSC03671.jpg) |
+| [![Photo 73 — Cat on a brick path beside white flowers](../previews/DSC03628.jpg)](../images/DSC03628.jpg) | [![Photo 75 — Rows of American flags across a road](../previews/DSC03671.jpg)](../images/DSC03671.jpg) |
 | [![Photo 76 — American flags surrounding a stone monument](../previews/DSC03675.jpg)](../images/DSC03675.jpg) | [![Photo 77 — Path between two rows of flags](../previews/DSC03676.jpg)](../images/DSC03676.jpg) | [![Photo 78 — Flags beside a memorial wall](../previews/DSC03678.jpg)](../images/DSC03678.jpg) |
 | [![Photo 79 — Close view of a flag billowing in the wind](../previews/DSC03679.jpg)](../images/DSC03679.jpg) | [![Photo 80 — Flag seen from below against a blue sky](../previews/DSC03680.jpg)](../images/DSC03680.jpg) | [![Photo 81 — Flag in the foreground of a tree-lined street](../previews/DSC03683.jpg)](../images/DSC03683.jpg) |
 | [![Photo 82 — Close-up of red and white stripes](../previews/DSC03685.jpg)](../images/DSC03685.jpg) | [![Photo 83 — Cat reclining on a wooden floor](../previews/DSC03698.jpg)](../images/DSC03698.jpg) | [![Photo 84 — Cat walking toward the camera](../previews/DSC03700.jpg)](../images/DSC03700.jpg) |
 | [![Photo 85 — Blue-eyed cat looking up from a wooden floor](../previews/DSC03704.jpg)](../images/DSC03704.jpg) | [![Photo 86 — Close-up of a striped cat’s face](../previews/DSC03706.jpg)](../images/DSC03706.jpg) | [![Photo 87 — Two people in formal clothes before a carnival backdrop](../previews/DSC03924.jpg)](../images/DSC03924.jpg) |
-| [![Photo 88 — Closer portrait with a red tie and pink dress](../previews/DSC03932.jpg)](../images/DSC03932.jpg) | [![Photo 89 — Two red fire trucks parked by pine trees](../previews/DSC03945.jpg)](../images/DSC03945.jpg) | [![Photo 90 — Rocky shoreline beside a wooded lake](../previews/DSC04089.jpg)](../images/DSC04089.jpg) |
+| [![Photo 89 — Two red fire trucks parked by pine trees](../previews/DSC03945.jpg)](../images/DSC03945.jpg) | [![Photo 90 — Rocky shoreline beside a wooded lake](../previews/DSC04089.jpg)](../images/DSC04089.jpg) |
 
 [Back to top ↑](#photo-gallery)
 
@@ -65,9 +65,9 @@ Some photos are from client shoots and are shared with permission. **Please do n
 | [![Photo 91 — Low view across grass and water toward trees](../previews/DSC04096.jpg)](../images/DSC04096.jpg) | [![Photo 92 — Blue lake reflecting the opposite shore](../previews/DSC04157.jpg)](../images/DSC04157.jpg) | [![Photo 94 — Sun low over a textured surface](../images/phone/photo-002.jpg)](../images/phone/photo-002.jpg) |
 | [![Photo 95 — Patches of snow beneath bright clouds](../images/phone/photo-003.jpg)](../images/phone/photo-003.jpg) | [![Photo 96 — Chicken perched on a fence in a tilted view](../images/phone/photo-004.jpg)](../images/phone/photo-004.jpg) | [![Photo 97 — Evergreen treetops disappearing into mist](../images/phone/photo-005.jpg)](../images/phone/photo-005.jpg) |
 | [![Photo 98 — Low sun beside a building with a steep roof](../images/phone/photo-006.jpg)](../images/phone/photo-006.jpg) | [![Photo 99 — Clouds above a ground-level view of pavement](../images/phone/photo-007.jpg)](../images/phone/photo-007.jpg) | [![Photo 100 — Sunlight breaking through clouds above rough ground](../images/phone/photo-008.jpg)](../images/phone/photo-008.jpg) |
-| [![Photo 101 — Cat curled up on a doormat](../images/phone/photo-009.jpg)](../images/phone/photo-009.jpg) | [![Photo 102 — Sports car on a monitor above a drawing of a car](../images/phone/photo-010.jpg)](../images/phone/photo-010.jpg) | [![Photo 103 — Cat resting beside a wall in the sun](../images/phone/photo-011.jpg)](../images/phone/photo-011.jpg) |
+| [![Photo 102 — Sports car on a monitor above a drawing of a car](../images/phone/photo-010.jpg)](../images/phone/photo-010.jpg) | [![Photo 103 — Cat resting beside a wall in the sun](../images/phone/photo-011.jpg)](../images/phone/photo-011.jpg) |
 | [![Photo 104 — Close portrait of a cat with dark ears](../images/phone/photo-012.jpg)](../images/phone/photo-012.jpg) | [![Photo 105 — Pond and autumn trees beyond a metal roof](../images/phone/photo-013.jpg)](../images/phone/photo-013.jpg) | [![Photo 106 — Orange sky reflected in water beside a roof](../images/phone/photo-014.jpg)](../images/phone/photo-014.jpg) |
-| [![Photo 107 — Band of orange light above a wooded shore](../images/phone/photo-015.jpg)](../images/phone/photo-015.jpg) | [![Photo 108 — Pink evening clouds over rooftops and water](../images/phone/photo-016.jpg)](../images/phone/photo-016.jpg) | [![Photo 109 — Pale moon above the top of a tree](../images/phone/photo-017.jpg)](../images/phone/photo-017.jpg) |
+| [![Photo 108 — Pink evening clouds over rooftops and water](../images/phone/photo-016.jpg)](../images/phone/photo-016.jpg) | [![Photo 109 — Pale moon above the top of a tree](../images/phone/photo-017.jpg)](../images/phone/photo-017.jpg) |
 | [![Photo 110 — Bird against a clear blue sky](../images/phone/photo-018.jpg)](../images/phone/photo-018.jpg) | [![Photo 111 — Streetlight beside a wet road under gray clouds](../images/phone/photo-019.jpg)](../images/phone/photo-019.jpg) | [![Photo 112 — Tree lit in warm tones at night](../images/phone/photo-020.jpg)](../images/phone/photo-020.jpg) |
 | [![Photo 113 — Cat looking down on a wooden deck](../images/phone/photo-021.jpg)](../images/phone/photo-021.jpg) | [![Photo 114 — Dense tangle of bare branches](../images/phone/photo-022.jpg)](../images/phone/photo-022.jpg) | [![Photo 115 — Last light behind bare trees](../images/phone/photo-023.jpg)](../images/phone/photo-023.jpg) |
 | [![Photo 116 — Street between multistory buildings](../images/phone/photo-024.jpg)](../images/phone/photo-024.jpg) | [![Photo 117 — Tall windows lighting an interior with tables](../images/phone/photo-025.jpg)](../images/phone/photo-025.jpg) | [![Photo 118 — Distant hills beyond a flat rooftop](../images/phone/photo-026.jpg)](../images/phone/photo-026.jpg) |
