@@ -6,6 +6,8 @@ I like designing a part, fitting it to a robot, and seeing how the mechanism wor
 
 [![Visit my website](assets/visit-website.svg)](https://mp-engineering-portfolio.web.app/)
 
+Try **Boom** below the logos on my website. Tap twice to launch two orbs at once.
+
 <a id="explore"></a>
 ## Explore
 
