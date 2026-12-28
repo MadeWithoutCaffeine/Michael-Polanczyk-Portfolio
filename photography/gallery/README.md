@@ -1,6 +1,6 @@
 # Photography — Gallery
 
-[Home](../../README.md) · [About me](../../about.md) · [Engineering](../../engineering.md) · [Robotics](../../robotics.md) · [Experience](../../experience.md) · [Awards](../../awards/README.md) · [Sports](../../sports.md) · [Goals](../../goals.md) · [Photography](../README.md)
+[Home](../../README.md) · [Engineering](../../engineering/README.md) · [Photography](../README.md) · [Experience](../../experience.md) · [Awards](../../awards/README.md) · [About](../../about.md)
 
 <a id="photo-gallery"></a>
 

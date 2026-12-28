@@ -2,7 +2,7 @@
 
 [Home](README.md) · [About](about.md) · [Robotics](robotics.md)
 
-Most of my experience comes from working with teams: building FTC robots, competing through National Beta Club, and helping with school and community activities. This page summarizes my roles and results; [Awards](awards/README.md) holds the certificates and photos.
+I coordinate FTC robotics, compete through National Beta Club, and take part in school and community service. [See my certificates and award photos](awards/README.md).
 
 [FTC robotics](#ftc-robotics) · [Beta Club](#national-beta-club) · [Service](#community-service) · [Research](#science-fair-research) · [Plans](#research-and-competition-plans) · [Education and skills](#education-and-technical-skills)
 

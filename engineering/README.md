@@ -4,7 +4,7 @@
 
 [Portfolio](../README.md) · [Engineering overview](../engineering.md) · [License](LICENSE)
 
-I build robot parts, write software and test designs. These pages show how each project started, how far I got and what I’d try next.
+I design and build robot parts, write software, and test ideas. Choose a project to see what I made, what I learned, and what I’m working on now.
 
 <a id="choose-a-project"></a>
 
@@ -14,17 +14,17 @@ I build robot parts, write software and test designs. These pages show how each 
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [FTC Robotics — Team 3665](projects/ftc-robotics/README.md) | Robot controls, custom parts and team coordination for the LEOPOLD Gear Heads. | Ongoing team work |
-| [Airplane Wing Shape and Lift](projects/wing-lift-study/README.md) | My eighth-grade investigation earned a Naval Science Award. | Completed study |
-| [Custom PC Build](projects/custom-pc/README.md) | A compact desktop that started with an Arc A770 and now runs an RTX 3080. | Built and in use |
-| [MoDOT Bridge — 2026](projects/modot-bridge-2026/README.md) | A balsa bridge braced with string and put through a competition load test. | 13.2 lb supported at 28.65 g |
+| [FTC Robotics — Team 3665](projects/ftc-robotics/README.md) | I coordinate the team, model and print parts, and program our robot. | Ongoing team work |
+| [MoDOT Bridge — 2026](projects/modot-bridge-2026/README.md) | I braced a balsa bridge with string for the MoDOT load test. | 13.2 lb supported at 28.65 g |
+| [Airplane Wing Shape and Lift](projects/wing-lift-study/README.md) | I studied how wing shape affects lift and earned a Naval Science Award. | Completed study |
+| [Custom PC Build](projects/custom-pc/README.md) | I built the compact PC with an Intel Arc A770, then upgraded to an RTX 3080. | Built and in use |
 
 ## Work in progress
 
 | Project | Focus | Status |
 | --- | --- | --- |
 | [American Rocketry Challenge](projects/american-rocketry-challenge/README.md) | My three-member team has registered and has mentor support. | Design and parts underway |
-| [Portable Workshop Design](projects/portable-workshop/README.md) | An Inventor model for a workshop with a separate office. | CAD in progress · proposed build |
+| [Portable Workshop Design](projects/portable-workshop/README.md) | I’m modeling a portable workshop with an office separate from the workspace. | CAD in progress · proposed build |
 | [Eclipson Vortex RC Airplane](projects/rc-airplane/README.md) | Printing, assembly and electronics for my first RC airplane, from an Eclipson design. | Paused · summer 2027 restart planned |
 
 ## Programming projects
