@@ -4,6 +4,10 @@
 
 I keep these ideas when a build leaves me with a question or when I wish I had a tool I could make myself. My wing study got me thinking about a small wind tunnel. Close-up photography made me want a rail that could move the camera in small steps. I’m using these notes to work out what each idea would take before deciding which to build.
 
+![Commercial macro focusing rail with silver tracks and blue adjustment knobs](media/photos/macro-rail-reference.webp)
+
+*Reference photo · [Novoflex macro focusing rail photographed by Lucasbosch](https://commons.wikimedia.org/wiki/File:Novoflex_Castel-Q_back_angled.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized WebP.*
+
 <a id="at-a-glance"></a>
 <a id="project-guide"></a>
 

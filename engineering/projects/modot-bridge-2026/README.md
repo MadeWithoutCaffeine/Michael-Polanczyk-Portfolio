@@ -14,6 +14,12 @@ I drew and built a balsa bridge for the MoDOT competition and used string to bra
 
 I researched several layouts before drawing the final design on paper. With limited time and only the supplied materials, I settled on a simpler design with a strong base. I built and tensioned the bridge over roughly four to four and a half days. The [photo gallery](photos.md) has 19 construction photos and two post-test views.
 
+## String bracing
+
+[![Illustration of the returned balsa bridge, with one diagonal string highlighted and loose ends shown](media/drawings/bridge-string-bracing.webp)](media/drawings/bridge-string-bracing.webp)
+
+*Illustration based on my post-test photos. The teal line highlights one of the diagonals I used to brace the wooden frame.*
+
 ## What happened during testing
 
 The load of 13.2 lb is about 5.99 kg. Dividing it by the bridge mass gives a calculated ratio of about 209:1. That ratio is separate from the official competition score. Two strings I had tensioned slightly too tightly lost their hold. One loosened and another slipped, disrupting the bracing and ending the test. I had expected around 90% efficiency before testing. The condition of the returned frame alone leaves its remaining capacity unknown.

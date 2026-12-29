@@ -1,16 +1,19 @@
-# Creative Commons Attribution 4.0 International
+# Engineering rights and licenses
 
-Copyright (c) 2026 Michael Polanczyk.
+Copyright © Michael Polanczyk.
 
-Except where otherwise noted, Michael Polanczyk's original code, project designs, writing, photographs, videos, and other original materials in this engineering directory are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+All rights reserved in Michael Polanczyk's new original engineering material, including original project banners, illustrations, preview renders, photos, writing, and code, unless an item explicitly carries a different license. Reuse requires prior written permission except as permitted by applicable law. Public display of a preview does not grant rights to the underlying design.
 
-To view the license and its legally binding terms, visit:
-https://creativecommons.org/licenses/by/4.0/legalcode
+## Previously licensed material
+
+Original engineering material already released under Creative Commons Attribution 4.0 International (CC BY 4.0) through Git revision `47437ea6d4d8cb09c3ff67159fa9a8a28882e353` remains available under that license. Existing exclusions still apply. When a file has since been updated, refer to the licensed version for the material covered by CC BY 4.0.
+
+Full CC BY 4.0 terms are available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 You may share and adapt the licensed material for any purpose, including commercially, provided you give appropriate credit, provide a link to the license, and indicate if changes were made. You may not impose additional legal or technological restrictions that prevent others from exercising the licensed rights.
 
-Suggested attribution: Michael Polanczyk, Engineering Projects, https://github.com/MadeWithoutCaffeine/Michael-Polanczyk-Portfolio/tree/main/engineering, licensed under CC BY 4.0. Indicate any changes you make.
+For attribution, credit Michael Polanczyk and the relevant Engineering project, link to the licensed version and the CC BY 4.0 terms, and indicate any changes.
 
-Third-party materials, including Eclipson airplane designs, externally sourced code, and other credited designs or files, are excluded from this license and remain subject to their respective owners' terms. This license grants only rights Michael Polanczyk owns or has authority to license.
+Team and third-party material remains subject to its respective rights holders' terms. This includes Team 3665 work, REV Robotics components, Eclipson airplane designs, externally sourced code, and separately credited designs, media, or files. See each project's credits for applicable licenses and attribution. This notice grants no rights in material owned by others.
 
 The summary above does not replace the full license terms linked above.

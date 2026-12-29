@@ -6,6 +6,8 @@
 
 I design and build robot parts, write software, and test ideas. Choose a project to see what I made, what I learned, and what I’m working on now.
 
+© Michael Polanczyk · [Rights and licenses](LICENSE)
+
 <a id="choose-a-project"></a>
 
 <div><a href="#builds-and-experiments">Builds and experiments</a> · <a href="#work-in-progress">Work in progress</a> · <a href="#programming-projects">Programming projects</a> · <a href="#planned-projects">Planned projects</a></div>

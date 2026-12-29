@@ -4,6 +4,10 @@
 
 In late September 2026, we worked on gear ratios in my Principles of Engineering class at CTC. I wanted to see what happened when I changed the gear sizes or how they connected, so I wrote a calculator in HTML, CSS and JavaScript. I used Google and Reddit when I needed help with the code or the math.
 
+![My gear calculator showing two meshed gears and a 50 RPM output](media/photos/calculator-example.webp)
+
+*My calculator running the 20-tooth and 40-tooth example below.*
+
 ## Use the calculator
 
 Open [Gear_Calculator.html](Gear_Calculator.html) on GitHub and select **Download raw file** to save a copy that works offline. Open the saved file in a browser, or **[use the live calculator](https://mp-engineering-portfolio.web.app/engineering/projects/gear-calculator/Gear_Calculator)**.

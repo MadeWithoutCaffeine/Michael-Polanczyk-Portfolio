@@ -18,3 +18,5 @@ Try **Boom** below the logos on my website. Tap twice to launch two orbs at once
 | <a id="a-few-highlights"></a>[**Experience**](experience.md) | My roles in FTC robotics, Beta Club, and community service. |
 | [**Awards**](awards/README.md) | Science fair, academic, citizenship, and athletics recognition. |
 | [**About**](about.md) | My pre-engineering studies, interest in flight, and college plans. |
+
+© Michael Polanczyk · [Engineering rights](engineering/LICENSE) · [Photography rights](photography/LICENSE.md)

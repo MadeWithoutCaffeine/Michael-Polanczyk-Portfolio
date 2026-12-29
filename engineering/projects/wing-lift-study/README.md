@@ -4,6 +4,10 @@
 
 In eighth grade I wanted to find out how the shape of a wing affects lift. I investigated that question and presented the completed project at my local science fair and at the Southeast Missouri Regional Science Fair, where I received a Naval Science Award.
 
+![Fluorescent blue streaks across a wind tunnel model viewed from above](media/photos/wing-flow-reference.webp)
+
+*Reference photo · Fluorescent oil traces airflow over a wind tunnel model. [NASA Langley / Preston Martin](https://www.nasa.gov/image-article/glow-with-flow/).*
+
 <a id="at-a-glance"></a>
 <a id="background"></a>
 

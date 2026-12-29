@@ -2,13 +2,31 @@
 
 [All projects](../../README.md) · [Portfolio](../../../README.md)
 
-On the LEOPOLD Gear Heads, I get to work on a mechanism from the Inventor model through to the code that controls it. I coordinate FTC Team 3665 and handle all of our CAD design, 3D printing and programming. I’m also one of three teammates who assemble the robot.
+I coordinate the LEOPOLD Gear Heads (FTC Team 3665), design and print parts, and program our robot. I’m also one of three teammates who build it.
+
+[![Three-quarter CAD view of Team 3665’s BIOBUZZ robot](3d/robot-r35.webp)](https://mp-engineering-portfolio.web.app/engineering/projects/ftc-robotics/3d/index.html)
+
+*BIOBUZZ Version 1 · In CAD revision R35, I moved the battery 17 mm toward the rear and revised the intake-ramp ties. [View in 3D](https://mp-engineering-portfolio.web.app/engineering/projects/ftc-robotics/3d/index.html)*
+
+## Earlier CAD revisions
+
+<div class="eng-robot-revisions">
+
+![Side cutaway showing the roller, ramp and inside of the robot](media/drawings/robot-r28b-cutaway.webp)
+
+*R28B · The cutaway shows how I routed the path from the intake roller up the ramp.*
+
+![Exploded CAD view of the left intake wall, orange ramp and alignment pins](media/drawings/robot-r34-intake.webp)
+
+*R34 · I split the intake into a shorter upper print and a separate ramp, with pins to align them.*
+
+</div>
 
 <a id="at-a-glance"></a>
 
 ## My contribution
 
-I model parts and assemblies in Autodesk Inventor, print them on Bambu Lab printers, and work with the other builders to check fit and troubleshoot mechanisms. I develop and maintain our controls with FTC programming tools and help teammates learn the tools so they can take on parts of the work.
+I use Autodesk Inventor for CAD and Bambu Lab printers to make parts. I work with the other builders to check fit and troubleshoot mechanisms, and help teammates learn to use our tools.
 
 ## 3D printing and helping other students
 
@@ -28,3 +46,5 @@ I’d like to teach younger students introductory programming, CAD and 3D printi
 ## Credits
 
 The robot and competition awards belong to the team. My [robotics page](../../../robotics.md) has our membership history and links to official results. The [awards gallery](../../../awards/README.md#ftc-robotics-memorabilia) includes team memorabilia.
+
+© Michael Polanczyk · Team 3665. REV Robotics components appear in the previews under the [REV Robotics IP policy](https://www.revrobotics.com/ip-policy/) and [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

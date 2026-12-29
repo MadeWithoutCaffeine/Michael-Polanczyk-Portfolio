@@ -1,0 +1,359 @@
+.theme-engineering .eng-reference-note {
+  display: inline-block;
+  margin-inline-start: .35rem;
+  padding: .08rem .38rem;
+  border: 1px solid var(--eng-line);
+  border-radius: .28rem;
+  color: var(--eng-link);
+  font-size: .73rem;
+  white-space: nowrap;
+}
+
+.theme-engineering :is(.eng-tile-media--robot-cad, .eng-tile-media--rocket-reference, .eng-tile-media--lattice-reference, .eng-tile-media--rail-reference) img {
+  object-fit: contain;
+}
+
+.theme-engineering .eng-tile-media--robot-cad {
+  background: radial-gradient(ellipse at center, #4d6579, #233446);
+}
+
+.theme-engineering .eng-tile-media--rocket-reference {
+  background: #323b3a;
+}
+
+.theme-engineering .eng-tile-media--lattice-reference {
+  background: #bebdbd;
+}
+
+.theme-engineering .eng-tile-media--rail-reference {
+  background: #fff;
+}
+
+.theme-engineering .eng-tile-media--calculator-example img {
+  object-position: center 49%;
+}
+
+.theme-engineering .eng-lead--media > .eng-figure figcaption {
+  margin-top: .5rem;
+  color: var(--eng-muted);
+  font-size: .88rem;
+  line-height: 1.45;
+}
+
+.theme-engineering .eng-lead--media > .eng-figure figcaption a {
+  display: inline;
+  width: auto;
+  background: transparent;
+}
+
+.theme-engineering .eng-lead--robot-cad > .eng-figure figcaption a {
+  display: inline-block;
+  margin: .38rem .15rem 0 .15rem;
+  padding: .42rem .72rem;
+  border: 1px solid var(--eng-line);
+  border-radius: .36rem;
+  background: #223a49;
+  color: var(--eng-text);
+  font-weight: 650;
+}
+
+.theme-engineering :is(.eng-lead--photo-reference, .eng-lead--rocket-reference, .eng-lead--lattice-reference, .eng-lead--rail-reference, .eng-lead--calculator-example) > .eng-figure img {
+  width: 100%;
+  border-radius: .36rem;
+  object-fit: contain;
+  background: #20252c;
+}
+
+.theme-engineering .eng-robot-revisions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--eng-space);
+}
+
+.theme-engineering .eng-robot-revisions .eng-figure {
+  width: 100%;
+  margin: .2rem 0 0;
+}
+
+.theme-engineering .eng-robot-revisions .eng-figure a {
+  width: 100%;
+}
+
+.theme-engineering .eng-robot-revisions .eng-figure img {
+  width: 100%;
+  height: clamp(7rem, 20vw, 11rem);
+  border-radius: .36rem;
+  object-position: center;
+  background: #252d35;
+}
+
+.theme-engineering .eng-robot-revisions figcaption {
+  margin-top: .45rem;
+  color: var(--eng-muted);
+  font-size: .88rem;
+}
+
+@media (min-width: 960px) {
+  .theme-engineering .eng-directory--blueprint {
+    position: relative;
+  }
+
+  .theme-engineering .eng-directory--blueprint::before,
+  .theme-engineering .eng-directory--blueprint::after {
+    position: absolute;
+    top: -6.6rem;
+    right: .1rem;
+    width: min(33%, 23rem);
+    height: 11.4rem;
+    pointer-events: none;
+    content: '';
+  }
+
+  .theme-engineering .eng-directory--blueprint::before {
+    background-image:
+      linear-gradient(#cbe9ff24 1px, transparent 1px),
+      linear-gradient(90deg, #cbe9ff24 1px, transparent 1px),
+      radial-gradient(ellipse at center, #133c65c9, transparent 72%);
+    background-size: 15px 15px, 15px 15px, 100% 100%;
+    mask-image: radial-gradient(ellipse, #000 39%, transparent 74%);
+  }
+
+  .theme-engineering .eng-directory--blueprint::after {
+    background: url("../projects/ftc-robotics/media/drawings/robot-r35-wireframe.webp") center / contain no-repeat;
+    filter: grayscale(1) contrast(1.8) brightness(1.8);
+    mix-blend-mode: screen;
+    opacity: .76;
+  }
+}
+
+.theme-engineering .eng-cover {
+  --cover-left: 68%;
+  --cover-ink: #244658;
+  display: grid;
+  grid-template-columns: minmax(0, var(--cover-left)) minmax(0, 1fr);
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: .34rem;
+  background: radial-gradient(ellipse at 40% 45%, var(--cover-ink), #122633 99%);
+}
+
+.theme-engineering .eng-tile-media--cover > .eng-cover {
+  position: absolute;
+  inset: 0;
+}
+
+.theme-engineering .eng-cover-figure .eng-cover {
+  aspect-ratio: 2 / 1;
+}
+
+.theme-engineering .eng-cover > :is(.eng-cover-main, .eng-cover-detail) {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.theme-engineering .eng-cover-detail {
+  background: var(--cover-ink);
+  border-left: 1px solid #fff5;
+}
+
+.theme-engineering .eng-cover :is(.eng-cover-main, .eng-cover-detail) img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: var(--cover-position, center);
+  transition: scale .25s ease;
+}
+
+.theme-engineering .eng-tile:is(:hover, :focus-visible) .eng-cover-detail img,
+.theme-engineering .eng-cover-figure > a:is(:hover, :focus-visible) .eng-cover-detail img {
+  scale: 1.05;
+}
+
+.theme-engineering .eng-tile:focus-visible .eng-cover,
+.theme-engineering .eng-cover-figure > a:focus-visible {
+  outline: 2px solid #b7ddef;
+  outline-offset: -2px;
+}
+
+.theme-engineering .eng-cover--bridge .eng-cover-main { --cover-position: center 47%; }
+.theme-engineering .eng-cover--bridge .eng-cover-detail { --cover-position: 48% 43%; }
+
+.theme-engineering .eng-cover--robot {
+  --cover-left: 63%;
+  --cover-ink: #2e3e53;
+}
+
+.theme-engineering .eng-cover--robot .eng-cover-main { --cover-position: 49% 49%; }
+.theme-engineering .eng-cover--robot .eng-cover-detail img { width: 130%; left: -16%; }
+
+.theme-engineering .eng-cover--pc {
+  --cover-left: 61%;
+  --cover-ink: #343437;
+}
+.theme-engineering .eng-cover--pc .eng-cover-main { --cover-position: center 32%; }
+.theme-engineering .eng-cover--pc .eng-cover-detail { --cover-position: 51% 38%; }
+
+.theme-engineering .eng-cover--airflow {
+  --cover-left: 69%;
+  --cover-ink: #0c0d21;
+}
+.theme-engineering .eng-cover--airflow .eng-cover-main { --cover-position: center 53%; }
+.theme-engineering .eng-cover--airflow .eng-cover-detail img { width: 180%; left: -38%; }
+
+.theme-engineering .eng-cover--vortex { --cover-left: 69%; }
+.theme-engineering .eng-cover--vortex .eng-cover-main img { object-fit: contain; }
+.theme-engineering .eng-cover--vortex .eng-cover-detail { --cover-position: 60% 66%; }
+
+.theme-engineering .eng-cover--workshop {
+  --cover-left: 70%;
+  --cover-ink: #3e69a3;
+}
+.theme-engineering .eng-cover--workshop .eng-cover-main img { object-fit: contain; }
+.theme-engineering .eng-cover--workshop .eng-cover-detail img { width: 195%; left: -8%; }
+.theme-engineering .eng-cover--workshop .eng-cover-main { background: #557db2; }
+
+.theme-engineering .eng-cover--screens { --cover-ink: #23423d; }
+.theme-engineering .eng-cover--screens .eng-cover-main { --cover-position: 49% 19%; }
+.theme-engineering .eng-cover--screens .eng-cover-detail { --cover-position: center 16%; }
+.theme-engineering .eng-cover--screens .eng-cover-detail img { object-fit: contain; }
+
+.theme-engineering .eng-cover--liftoff {
+  --cover-left: 38%;
+  --cover-ink: #363f37;
+}
+.theme-engineering .eng-cover--liftoff .eng-cover-main img { object-fit: contain; }
+.theme-engineering .eng-cover--liftoff .eng-cover-main { background: #313d36; }
+.theme-engineering .eng-cover--liftoff .eng-cover-detail { --cover-position: center 91%; }
+
+.theme-engineering .eng-cover--lattice {
+  --cover-left: 56%;
+  --cover-ink: #c4c2c1;
+}
+.theme-engineering .eng-cover--lattice .eng-cover-main { --cover-position: center 47%; }
+.theme-engineering .eng-cover--lattice .eng-cover-detail img { width: 214%; left: -94%; }
+.theme-engineering .eng-cover--lattice .eng-cover-detail { --cover-position: right 46%; }
+
+.theme-engineering .eng-cover--test-section {
+  --cover-left: 65%;
+  --cover-ink: #555043;
+}
+.theme-engineering .eng-cover--test-section .eng-cover-main { --cover-position: center 76%; }
+.theme-engineering .eng-cover--test-section .eng-cover-detail img { width: 205%; left: -105%; }
+.theme-engineering .eng-cover--test-section .eng-cover-detail { --cover-position: center 85%; }
+
+.theme-engineering .eng-cover--focus-rail {
+  --cover-left: 71%;
+  --cover-ink: #fff;
+  background: #fff;
+}
+.theme-engineering .eng-cover--focus-rail .eng-cover-main img { object-fit: contain; }
+.theme-engineering .eng-cover--focus-rail .eng-cover-detail { border-color: #53748966; }
+.theme-engineering .eng-cover--focus-rail .eng-cover-detail img { width: 230%; left: -57%; }
+.theme-engineering .eng-cover--focus-rail .eng-cover-detail { --cover-position: center 59%; }
+
+.theme-engineering :is(.eng-cover--gearset, .eng-cover--mecanum) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  background:
+    linear-gradient(#a6c7dc16 1px, transparent 1px) center / 19px 19px,
+    linear-gradient(90deg, #a6c7dc16 1px, transparent 1px) center / 19px 19px,
+    radial-gradient(ellipse at center, #2d5266, #132734 90%);
+}
+
+.theme-engineering .eng-cover-drawing {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  font-family: inherit;
+}
+
+.theme-engineering .eng-cover-figure > a {
+  display: block;
+  padding: 0;
+  border-radius: .34rem;
+}
+
+.theme-engineering .eng-lead--robot > .eng-cover-figure figcaption a {
+  display: inline-block;
+  margin-top: .35rem;
+  padding: .36rem .65rem;
+  border: 1px solid var(--eng-line);
+  border-radius: .36rem;
+  background: #223a49;
+  color: var(--eng-text);
+  font-weight: 650;
+}
+
+.theme-engineering .eng-mechanisms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--eng-space);
+  margin-top: 1rem;
+}
+
+.theme-engineering .eng-mechanisms .eng-figure {
+  width: 100%;
+  max-width: 27rem;
+  margin: 0;
+}
+
+.theme-engineering .eng-mechanism {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--eng-line);
+  border-radius: .36rem;
+  background:
+    linear-gradient(#a6c7dc13 1px, transparent 1px) center / 18px 18px,
+    linear-gradient(90deg, #a6c7dc13 1px, transparent 1px) center / 18px 18px,
+    #142d3d;
+}
+
+.theme-engineering .eng-mechanism text { fill: #eef8ff; font: 600 14px system-ui, sans-serif; }
+.theme-engineering .eng-mechanism-part,
+.theme-engineering .eng-mechanism-motion,
+.theme-engineering .eng-mechanism-callout {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-engineering .eng-mechanism-part { fill: #284d61; stroke: #a8cfe2; stroke-width: 1.7; }
+.theme-engineering .eng-mechanism-motion { fill: none; stroke: #ffd395; stroke-width: 2.25; }
+.theme-engineering .eng-mechanism-callout { fill: none; stroke: #a8cfe2; stroke-width: 1; }
+
+@media (max-width: 530px) {
+  .theme-engineering .eng-robot-revisions { grid-template-columns: 1fr; }
+
+  .theme-engineering .eng-tile:has(> .eng-tile-media--cover) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .35rem;
+    padding: .43rem;
+  }
+
+  .theme-engineering .eng-tile:has(> .eng-tile-media--cover) .eng-tile-copy {
+    padding: .25rem .22rem .4rem;
+  }
+
+  .theme-engineering .eng-tile-media--cover {
+    min-height: 0;
+    aspect-ratio: 2.58;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-engineering .eng-cover :is(.eng-cover-main, .eng-cover-detail) img { transition: none; }
+  .theme-engineering .eng-tile:is(:hover, :focus-visible) .eng-cover-detail img,
+  .theme-engineering .eng-cover-figure > a:is(:hover, :focus-visible) .eng-cover-detail img { scale: 1; }
+}
