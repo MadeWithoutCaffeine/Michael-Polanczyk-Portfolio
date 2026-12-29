@@ -4,6 +4,10 @@
 
 I wanted a place where I could leave a project set up between work sessions, so I started designing a portable workshop in Autodesk Inventor. I’m working out the dimensions, frame and roof, and planning an open workspace with a sliding door to close off the office. The workshop is a future proposal and is still at the CAD stage.
 
+![Unfinished Autodesk Inventor workshop model showing floor and wall framing, door and window openings, and a roof assembly displayed above the walls](media/photos/IMG_3076.jpeg)
+
+*Current design shared November 12, 2026. The roof assembly is shown above the walls so the framing is easier to see. This revision is unfinished and still needs adjustments.*
+
 <a id="at-a-glance"></a>
 <a id="project-guide"></a>
 
@@ -12,10 +16,6 @@ I wanted a place where I could leave a project set up between work sessions, so 
 I share an office at home with three other family members, so it’s hard to find room for my tools and projects. With an open floor, I could arrange my work surfaces around the job at hand. When I need a separate place for CAD, programming or other desk work, I could close the sliding door.
 
 ## Current CAD model
-
-![Unfinished Autodesk Inventor workshop model showing floor and wall framing, door and window openings, and a roof assembly displayed above the walls](media/photos/IMG_3076.jpeg)
-
-*Current design shared November 12, 2026. The roof assembly is shown above the walls so the framing is easier to see. This revision is unfinished and still needs adjustments.*
 
 The layout, dimensions, framing, roof geometry and approach to portability are my design. I’ve reworked them using sketches, research and Inventor. Working in CAD lets me check clearances and see how parts fit before I spend money on materials.
 

@@ -4,6 +4,10 @@
 
 I wanted to understand how a PC goes together, so I spent months choosing the parts and assembled it myself. The compact Mechanic Master Cool Cube C28 made me think about fit, cooling, cost and room to upgrade before I ordered anything. I first built it with an Intel Arc A770 and later switched to an RTX 3080.
 
+[![My open C28 case with the RTX 3080 installed](media/photos/05_IMG_1627_reviewed.jpg)](photos.md#rtx-3080-interior-overview)
+
+*I removed the side panel to show how the RTX 3080 fits inside the compact C28 case.*
+
 <a id="at-a-glance"></a>
 <a id="project-guide"></a>
 <a id="background"></a>

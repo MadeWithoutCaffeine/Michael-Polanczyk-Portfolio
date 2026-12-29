@@ -12,17 +12,13 @@ I looked into designing my first RC airplane from scratch, then chose the Eclips
 <a id="project-guide"></a>
 <a id="background"></a>
 
-[<img src="media/photos/IMG_1442.jpg" alt="Open Photos: Vortex wing assembly" width="600">](photos.md)
-
-*Wing assembly, May 26, 2026. Select the image to open Photos.*
-
 ## Current status
 
-My April 22–May 29 build update includes [photos](photos.md) and [videos](videos.md) from May 22, 26 and 27. A stolen carbon-fiber shipment and a switch from an ER6 to an ER8 receiver added delays and cost.
+My April 22–May 29 build update includes [photos](photos.md) and [videos](videos.md) from May 22, 26 and 27. A stolen carbon-fiber shipment and a switch from an ER6 to an ER8 receiver added delays and cost. The [May 26 assembly photo](media/photos/IMG_1442.jpg) shows one of the wing sections as I worked on it.
 
 ## How the aileron moves
 
-In Eclipson’s design, the servo shaft turns the outboard aileron directly. Moving the two ailerons in opposite directions rolls the airplane. [Eclipson Vortex design](https://www.eclipson-airplanes.com/motorgliders/vortex)
+In Eclipson’s design, the servo shaft turns the outboard aileron directly at its hinge. When one aileron goes up and the other goes down, the wings produce different amounts of lift and the airplane rolls. [Eclipson Vortex design](https://www.eclipson-airplanes.com/motorgliders/vortex)
 
 ## Next steps
 

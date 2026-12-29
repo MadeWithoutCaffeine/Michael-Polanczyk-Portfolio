@@ -4,6 +4,10 @@
 
 I wanted to see my notes, tasks, events and other records together, so I planned Clear around what I actually needed to check and update each day. I chose what the workspace should cover and how those features should work together. I still open the web version from my phone’s home screen occasionally, and I’ve put further development on hold.
 
+[![Privacy-edited desktop screenshot of Clear’s Summary page](media/photos/website-summary.png)](photos.md#website-version)
+
+*The Summary page brings reminders and other records into one view. I’ve blurred private details in this screenshot.*
+
 <a id="at-a-glance"></a>
 <a id="project-guide"></a>
 <a id="background"></a>

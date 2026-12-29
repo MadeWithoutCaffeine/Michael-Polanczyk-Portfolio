@@ -12,6 +12,8 @@ I drew and built a balsa bridge for the MoDOT competition and used string to bra
 
 *After the test. The frame was still standing when I received it back; the loose strings were the main visible change.*
 
+## Designing and building the bridge
+
 I researched several layouts before drawing the final design on paper. With limited time and only the supplied materials, I settled on a simpler design with a strong base. I built and tensioned the bridge over roughly four to four and a half days. The [photo gallery](photos.md) has 19 construction photos and two post-test views.
 
 ## String bracing

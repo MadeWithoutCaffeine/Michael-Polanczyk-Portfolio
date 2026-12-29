@@ -4,6 +4,10 @@
 
 As the programmer for FTC Team 3665, I’ve had to work through questions like how to check a motor direction or mix the controls for a mecanum drive. I chose and organized twelve Java lessons around questions like those, starting with a first OpMode and ending with path following and debugging. The eight example programs teach specific skills separately from our competition code.
 
+[![Four-wheel mecanum chassis with the roller directions forming an X from above](media/drawings/mecanum-chassis.webp)](05-mecanum.md)
+
+*Illustrative mecanum chassis. The roller directions form an X from above. In the [mecanum lesson](05-mecanum.md), I explain how four motor commands let the chassis move sideways or turn.*
+
 <a id="at-a-glance"></a>
 <a id="project-guide"></a>
 <a id="background"></a>
